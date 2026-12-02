@@ -2745,6 +2745,18 @@
     // Welcome Wax-Seal Overlay
     const envelopeOverlay = document.getElementById('envelope-overlay');
     const waxSealBtn = document.getElementById('wax-seal-btn');
+    const skipEnvelope = new URLSearchParams(window.location.search).get('open') === '1';
+
+    if (skipEnvelope) {
+      if (envelopeOverlay) envelopeOverlay.remove();
+      document.body.classList.remove('overlay-open');
+      // Start background music on first interaction if browser blocks autoplay
+      startBaptismMusic();
+      const resumeOnTap = () => {
+        if (bgMusic && bgMusic.paused) startBaptismMusic();
+      };
+      document.addEventListener('pointerdown', resumeOnTap, { once: true });
+    }
 
     function openInvitation() {
       if (!envelopeOverlay || envelopeOverlay.classList.contains('is-opening')) return;
@@ -2999,7 +3011,7 @@
       revealTargets.forEach((el) => io.observe(el));
     }
 
-    if (!envelopeOverlay) {
+    if (!envelopeOverlay || skipEnvelope) {
       initScrollReveal();
     }
   </script>
