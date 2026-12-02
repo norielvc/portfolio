@@ -1,0 +1,2980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baptism Invitation — Ava Lucia</title>
+  <link rel="preload" as="image" href="invitation/viber_image_2026-12-02_13-16-41-460.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-cream: #ffffff;
+      --pink-soft: #fdf2f6;
+      --pink-blush: #f2cdd9;
+      --pink-rose: #c96f89;
+      --pink-deep: #9e4b64;
+      --sage-soft: #8fa698;
+      --sage-deep: #5e7868;
+      --gold-light: #f4df9d;
+      --gold-mid: #d4af37;
+      --gold-dark: #9c7a1f;
+      --text-ink: #382c30;
+      --text-muted: #6e5a60;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 0;
+      padding: 0 16px 40px;
+      background-color: #f3e2e9;
+      background-attachment: fixed;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--text-ink);
+      overflow-x: hidden;
+    }
+
+    /* ── FIXED & MOVING STUDIO BOKEH & PETALS BACKDROP ────────── */
+    .studio-backdrop {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      background-color: #faf0f4;
+      background-image:
+        radial-gradient(circle at 22% 18%, rgba(255, 250, 244, 0.85) 0%, transparent 48%),
+        radial-gradient(circle at 82% 24%, rgba(251, 229, 237, 0.65) 0%, transparent 48%),
+        radial-gradient(circle at 18% 82%, rgba(235, 244, 238, 0.55) 0%, transparent 46%),
+        radial-gradient(circle at 84% 85%, rgba(249, 224, 233, 0.6) 0%, transparent 48%),
+        radial-gradient(circle at 50% 45%, #fffcfd 0%, #f7eaf0 70%, #f1dfe7 100%);
+    }
+
+    .bokeh {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.72;
+      animation: driftBokeh 16s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .bokeh-1 { width: 340px; height: 340px; top: -70px; left: 4%; background: radial-gradient(circle, rgba(255, 246, 230, 0.85) 0%, transparent 70%); animation-duration: 15s; }
+    .bokeh-2 { width: 380px; height: 380px; top: 8%; right: 2%; background: radial-gradient(circle, rgba(247, 202, 218, 0.6) 0%, transparent 70%); animation-duration: 19s; animation-delay: -5s; }
+    .bokeh-3 { width: 320px; height: 320px; bottom: 2%; left: 4%; background: radial-gradient(circle, rgba(214, 231, 221, 0.6) 0%, transparent 70%); animation-duration: 17s; animation-delay: -9s; }
+    .bokeh-4 { width: 400px; height: 400px; bottom: -90px; right: 6%; background: radial-gradient(circle, rgba(244, 209, 221, 0.68) 0%, transparent 70%); animation-duration: 21s; animation-delay: -12s; }
+
+    @keyframes driftBokeh {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(24px, -18px, 0) scale(1.08); }
+      100% { transform: translate3d(-18px, 22px, 0) scale(0.95); }
+    }
+
+    .petal {
+      position: absolute;
+      top: -40px;
+      border-radius: 75% 25% 70% 30% / 65% 35% 65% 35%;
+      background: radial-gradient(circle at 35% 35%, #fff6f9 0%, #f4bfd1 65%, #df92ac 100%);
+      filter: blur(1px);
+      opacity: 0.58;
+      animation: fallPetal linear infinite;
+      will-change: transform, opacity;
+    }
+
+    .petal-1  { width: 22px; height: 16px; left: 8%;  animation-duration: 14s; animation-delay: -2s; }
+    .petal-2  { width: 18px; height: 14px; left: 19%; animation-duration: 17s; animation-delay: -8s; filter: blur(1.8px); opacity: 0.45; }
+    .petal-3  { width: 26px; height: 19px; left: 32%; animation-duration: 15s; animation-delay: -5s; }
+    .petal-4  { width: 16px; height: 12px; left: 68%; animation-duration: 16s; animation-delay: -11s; filter: blur(1.6px); opacity: 0.45; }
+    .petal-5  { width: 24px; height: 18px; left: 78%; animation-duration: 13s; animation-delay: -3s; }
+    .petal-6  { width: 20px; height: 15px; left: 89%; animation-duration: 18s; animation-delay: -9s; }
+    .petal-7  { width: 15px; height: 11px; left: 12%; animation-duration: 19s; animation-delay: -14s; filter: blur(2px); opacity: 0.4; }
+    .petal-8  { width: 21px; height: 16px; left: 84%; animation-duration: 15s; animation-delay: -7s; }
+
+    @keyframes fallPetal {
+      0% {
+        transform: translate3d(0, -5vh, 0) rotate(0deg);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.58;
+      }
+      50% {
+        transform: translate3d(32px, 50vh, 0) rotate(140deg);
+      }
+      90% {
+        opacity: 0.52;
+      }
+      100% {
+        transform: translate3d(-24px, 108vh, 0) rotate(290deg);
+        opacity: 0;
+      }
+    }
+
+    .invitation-card {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── INVITATION CARD ───────────────────────────────────────── */
+    .invitation-card {
+      position: relative;
+      width: min(100%, 580px);
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 14% 12%, rgba(248, 224, 233, 0.36) 0%, transparent 44%),
+        radial-gradient(circle at 88% 14%, rgba(226, 238, 231, 0.3) 0%, transparent 40%),
+        radial-gradient(circle at 12% 86%, rgba(248, 224, 233, 0.32) 0%, transparent 46%),
+        radial-gradient(circle at 86% 84%, rgba(244, 216, 226, 0.3) 0%, transparent 42%),
+        radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 248, 251, 0.65) 100%);
+      border-radius: 8px;
+      box-shadow:
+        0 24px 60px rgba(86, 48, 60, 0.16),
+        0 4px 14px rgba(86, 48, 60, 0.08),
+        inset 0 0 0 1px rgba(201, 111, 137, 0.18);
+      overflow: clip;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* Fixed & Moving Card Background Layer */
+    .card-bg-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .card-bg-sticky {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      contain: layout style paint;
+    }
+
+    /* Delicate double foil stationery border */
+    .invitation-card::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.42);
+      border-radius: 4px;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .invitation-card::after {
+      content: '';
+      position: absolute;
+      inset: 14px;
+      border: 0.75px solid rgba(201, 111, 137, 0.25);
+      border-radius: 3px;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    /* Cotton watercolor paper texture */
+    .paper-texture {
+      position: absolute;
+      inset: -4%;
+      width: 108%;
+      height: 108%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.3;
+      mix-blend-mode: multiply;
+      animation: cardWashDrift 14s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    /* Subtle gold foil speckles */
+    .gold-speckles {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.72;
+      animation: goldShimmer 5s ease-in-out infinite alternate;
+    }
+
+    /* Bottom watercolor wash */
+    .bottom-wash {
+      position: absolute;
+      left: -10%;
+      right: -10%;
+      bottom: -4%;
+      height: 18%;
+      pointer-events: none;
+      z-index: 1;
+      filter: blur(10px);
+      opacity: 0.45;
+    }
+
+    /* Subtle corner florals pinned flush to all 4 card viewport corners */
+    .corner-floral {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.68;
+      animation: floralSway 4.5s ease-in-out infinite alternate;
+    }
+
+    .corner-tl { top: 0;    left: 0;  transform-origin: top left; }
+    .corner-tr { top: 0;    right: 0; transform-origin: top right;    animation-direction: alternate-reverse; }
+    .corner-bl { bottom: 0; left: 0;  transform-origin: bottom left;  animation-direction: alternate-reverse; }
+    .corner-br { bottom: 0; right: 0; transform-origin: bottom right; }
+
+    /* Side-edge botanical vines (fixed in card viewport while scrolling) */
+    .side-florals-left,
+    .side-florals-right {
+      position: absolute;
+      top: 50%;
+      width: 68px;
+      height: 360px;
+      pointer-events: none;
+      z-index: 2;
+      opacity: 0.62;
+    }
+
+    .side-florals-left {
+      left: 0;
+      transform: translateY(-50%);
+      animation: sideSwayLeft 5.5s ease-in-out infinite alternate;
+    }
+
+    .side-florals-right {
+      right: 0;
+      transform: translateY(-50%);
+      animation: sideSwayRight 5.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes sideSwayLeft {
+      0%   { transform: translateY(-50%) rotate(0deg); }
+      100% { transform: translateY(-50%) translateX(2px) rotate(1.2deg); }
+    }
+
+    @keyframes sideSwayRight {
+      0%   { transform: translateY(-50%) rotate(0deg); }
+      100% { transform: translateY(-50%) translateX(-2px) rotate(-1.2deg); }
+    }
+
+    @keyframes cardWashDrift {
+      0%   { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-1.5%, 1.5%, 0) scale(1.03); }
+    }
+
+    @keyframes goldShimmer {
+      0%   { opacity: 0.55; transform: scale(1); }
+      100% { opacity: 0.92; transform: scale(1.015); }
+    }
+
+    @keyframes floralSway {
+      0%   { transform: scale(1) rotate(0deg); }
+      100% { transform: scale(1.02) rotate(0.6deg); }
+    }
+
+    /* Continuous falling floral petals inside card */
+    .card-petal {
+      position: absolute;
+      top: -24px;
+      width: 15px;
+      height: 11px;
+      border-radius: 75% 25% 70% 30% / 65% 35% 65% 35%;
+      background: radial-gradient(circle at 35% 35%, #fff6f9 0%, #f5bfd2 68%, #de8ea9 100%);
+      opacity: 0.62;
+      pointer-events: none;
+      z-index: 2;
+      animation: cardPetalFall linear infinite;
+      will-change: transform, opacity;
+    }
+
+    .card-petal.ivory {
+      background: radial-gradient(circle at 35% 35%, #ffffff 0%, #fcebf0 70%, #e7c0ce 100%);
+    }
+
+    .card-petal.rose {
+      background: radial-gradient(circle at 35% 35%, #fce1ea 0%, #e8a2b9 70%, #c97290 100%);
+    }
+
+    .cp-1  { left: 7%;  animation-duration: 10s; animation-delay: -1s; }
+    .cp-2  { left: 16%; animation-duration: 13s; animation-delay: -7s; width: 11px; height: 8px; }
+    .cp-3  { left: 25%; animation-duration: 11s; animation-delay: -4s; width: 16px; height: 12px; }
+    .cp-4  { left: 34%; animation-duration: 14s; animation-delay: -10s; width: 12px; height: 9px; }
+    .cp-5  { left: 45%; animation-duration: 12s; animation-delay: -3s; }
+    .cp-6  { left: 56%; animation-duration: 15s; animation-delay: -9s; width: 11px; height: 8px; }
+    .cp-7  { left: 66%; animation-duration: 11s; animation-delay: -6s; width: 16px; height: 11px; }
+    .cp-8  { left: 75%; animation-duration: 13s; animation-delay: -2s; }
+    .cp-9  { left: 84%; animation-duration: 10s; animation-delay: -8s; width: 13px; height: 9px; }
+    .cp-10 { left: 92%; animation-duration: 14s; animation-delay: -12s; width: 11px; height: 8px; }
+    .cp-11 { left: 12%; animation-duration: 16s; animation-delay: -14s; width: 13px; height: 10px; }
+    .cp-12 { left: 70%; animation-duration: 15s; animation-delay: -11s; width: 12px; height: 9px; }
+
+    @keyframes cardPetalFall {
+      0%   { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 0; }
+      10%  { opacity: 0.65; }
+      35%  { transform: translate3d(22px, 32vh, 0) rotate(110deg); }
+      70%  { transform: translate3d(-18px, 68vh, 0) rotate(220deg); opacity: 0.55; }
+      92%  { opacity: 0.45; }
+      100% { transform: translate3d(12px, 102vh, 0) rotate(320deg); opacity: 0; }
+    }
+
+    .card-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 44px 44px 56px;
+    }
+
+    /* ── TOP HEADER ────────────────────────────────────────────── */
+    .header-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .cross-icon {
+      width: 28px;
+      height: 36px;
+      margin-bottom: 4px;
+      filter: drop-shadow(0 2px 3px rgba(156, 122, 31, 0.25));
+    }
+
+    .invite-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(9px, 1.9vw, 11px);
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-ink);
+      margin-bottom: 2px;
+    }
+
+    .invite-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(36px, 8vw, 48px);
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      line-height: 0.96;
+      color: var(--pink-rose);
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+      margin: 2px 0 3px;
+    }
+
+    .invite-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(9.5px, 1.9vw, 11px);
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    .baby-name {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(54px, 11.5vw, 70px);
+      font-weight: 400;
+      line-height: 1.05;
+      padding: 4px 14px 2px;
+      position: relative;
+      z-index: 4;
+      margin-top: 12px;
+      margin-bottom: -4px;
+      background: linear-gradient(135deg, #c96f89 0%, #8f3954 48%, #c78b59 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 1px 1px rgba(143, 57, 84, 0.16));
+    }
+
+    /* ── CENTERPIECE: FLORAL GARLAND + PHOTO CIRCLE ────────────── */
+    .centerpiece {
+      position: relative;
+      width: calc(100% + 52px);
+      margin: 4px -26px 8px;
+      height: clamp(220px, 44vw, 265px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .garland-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+      overflow: visible;
+    }
+
+    .photo-frame-wrap {
+      position: relative;
+      z-index: 2;
+      width: clamp(178px, 36vw, 214px);
+      height: clamp(202px, 40vw, 244px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-circle {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 4px solid #ffffff;
+      box-shadow:
+        0 0 0 2px var(--pink-rose),
+        0 0 0 4.5px rgba(212, 175, 55, 0.35),
+        0 12px 28px rgba(105, 58, 72, 0.22);
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fcebf1 60%, #f6d5e0 100%);
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-circle .carousel-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      opacity: 0;
+      transform: scale(1.06);
+      transition: opacity 1.4s cubic-bezier(0.22, 1, 0.36, 1), transform 5.5s ease-out;
+      will-change: opacity, transform;
+    }
+
+    .photo-circle .carousel-slide.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .carousel-dots {
+      position: absolute;
+      bottom: -34px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      z-index: 4;
+    }
+
+    .carousel-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: rgba(201, 111, 137, 0.32);
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .carousel-dot.active {
+      background: var(--pink-deep);
+      transform: scale(1.3);
+    }
+
+    .photo-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 16px;
+      color: var(--pink-deep);
+      text-align: center;
+    }
+
+    .photo-placeholder svg {
+      width: 54px;
+      height: 54px;
+      opacity: 0.85;
+    }
+
+    .photo-placeholder span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.35;
+    }
+
+    .photo-overlay-hint {
+      position: absolute;
+      inset: 0;
+      background: rgba(158, 75, 100, 0.55);
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .photo-circle:hover .photo-overlay-hint {
+      opacity: 1;
+    }
+
+    .ribbon-bow {
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 72px;
+      height: 50px;
+      z-index: 3;
+      pointer-events: none;
+      filter: drop-shadow(0 3px 4px rgba(105, 58, 72, 0.2));
+    }
+
+    /* ── DATE, TIME, VENUE & RSVP ──────────────────────────────── */
+    .details-block {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      margin-top: 28px;
+      font-variant-numeric: lining-nums;
+    }
+
+    .date-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      max-width: 390px;
+    }
+
+    .date-side {
+      border-top: 1px solid rgba(201, 111, 137, 0.75);
+      border-bottom: 1px solid rgba(201, 111, 137, 0.75);
+      padding: 6px 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(10px, 2.1vw, 12px);
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--text-ink);
+      text-transform: uppercase;
+    }
+
+    .date-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1;
+      padding: 0 4px;
+    }
+
+    .date-month {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      color: var(--text-ink);
+      text-transform: uppercase;
+    }
+
+    .date-day {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-variant-numeric: lining-nums;
+      font-size: clamp(34px, 7vw, 42px);
+      font-weight: 700;
+      color: var(--pink-deep);
+      line-height: 0.95;
+      margin: 2px 0;
+    }
+
+    .date-year {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--text-ink);
+    }
+
+    /* ── COUNTDOWN ─────────────────────────────────────────────── */
+    .countdown-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      width: 100%;
+      max-width: 370px;
+      margin-top: 2px;
+    }
+
+    .countdown-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      width: 100%;
+      padding: 6px 0;
+      border-top: 1px solid rgba(201, 111, 137, 0.25);
+      border-bottom: 1px solid rgba(201, 111, 137, 0.25);
+    }
+
+    .countdown-box {
+      padding: 4px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .countdown-box:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 18%;
+      bottom: 18%;
+      width: 1px;
+      background: rgba(201, 111, 137, 0.28);
+    }
+
+    .countdown-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-size: clamp(22px, 4.6vw, 27px);
+      font-weight: 700;
+      line-height: 1;
+      color: var(--pink-deep);
+    }
+
+    .countdown-unit {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 8.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    /* ── ADD TO CALENDAR ───────────────────────────────────────── */
+    .calendar-wrap {
+      position: relative;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: -6px;
+      z-index: 5;
+    }
+
+    .calendar-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(201, 111, 137, 0.42);
+      border-radius: 999px;
+      padding: 8px 18px;
+      cursor: pointer;
+      box-shadow: 0 3px 10px rgba(105, 58, 72, 0.08);
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .calendar-btn:hover {
+      background: rgba(248, 224, 233, 0.55);
+      border-color: var(--pink-rose);
+      transform: translateY(-1px);
+    }
+
+    .calendar-btn svg {
+      width: 14px;
+      height: 14px;
+      color: var(--pink-rose);
+      flex-shrink: 0;
+    }
+
+    .calendar-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 50%;
+      transform: translateX(-50%) translateY(-4px);
+      min-width: 215px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(201, 111, 137, 0.35);
+      border-radius: 10px;
+      box-shadow: 0 12px 28px rgba(86, 48, 60, 0.16);
+      padding: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+    }
+
+    .calendar-wrap.open .calendar-menu {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .calendar-option {
+      appearance: none;
+      border: none;
+      background: none;
+      text-decoration: none;
+      width: 100%;
+      text-align: left;
+      padding: 9px 12px;
+      border-radius: 7px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text-ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .calendar-option:hover {
+      background: var(--pink-soft);
+      color: var(--pink-deep);
+    }
+
+    .calendar-option svg {
+      width: 14px;
+      height: 14px;
+      color: var(--pink-rose);
+      flex-shrink: 0;
+    }
+
+    /* ── CHURCH & RECEPTION VENUES (MINIMALIST) ───────────────── */
+    .venues-section {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 36px;
+      margin-top: 32px;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      margin: 8px 0 8px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201, 111, 137, 0.5), transparent);
+    }
+
+    .section-divider span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+
+    .venue-item {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+    }
+
+    .venue-icon {
+      width: 46px;
+      height: 46px;
+      color: var(--pink-rose);
+      margin-bottom: 4px;
+      opacity: 0.94;
+    }
+
+    .venue-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+
+    .venue-meta svg {
+      width: 14px;
+      height: 14px;
+      color: var(--gold-dark);
+      opacity: 0.85;
+    }
+
+    .venue-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(19.5px, 3.8vw, 22.5px);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--text-ink);
+    }
+
+    .venue-address {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--text-muted);
+      max-width: 305px;
+    }
+
+    .map-link {
+      margin-top: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+      padding: 5px 12px;
+      border-bottom: 1px solid rgba(158, 75, 100, 0.38);
+      transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .map-link:hover {
+      color: var(--pink-rose);
+      border-bottom-color: var(--pink-rose);
+      transform: translateY(-1px);
+    }
+
+    .map-link svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .venue-sep {
+      width: 80px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55), transparent);
+    }
+
+    /* ── DRESS CODE & RSVP (MINIMALIST) ────────────────────────── */
+    .info-section {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 36px;
+      margin-top: 34px;
+    }
+
+    .info-block {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      padding: 6px 10px;
+    }
+
+    .script-heading {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(34px, 7vw, 42px);
+      font-weight: 400;
+      line-height: 1.05;
+      padding: 2px 10px;
+      background: linear-gradient(135deg, #c96f89 0%, #8f3954 48%, #c78b59 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 1px 1px rgba(143, 57, 84, 0.12));
+    }
+
+    .info-subheading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 16.5px;
+      font-weight: 700;
+      font-style: italic;
+      color: var(--text-ink);
+      margin-top: 2px;
+    }
+
+    .pastel-swatches {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin: 2px 0 3px;
+    }
+
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 1px solid rgba(158, 75, 100, 0.25);
+      box-shadow: 0 1px 3px rgba(86, 48, 60, 0.12);
+    }
+
+    .info-copy {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 15.5px;
+      font-weight: 500;
+      line-height: 1.65;
+      color: #4a3b40;
+      max-width: 400px;
+    }
+
+    /* ── CLOSING MESSAGE & 3-PHOTO GALLERY ─────────────────────── */
+    .closing-section {
+      width: 100%;
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 28px;
+      margin-top: 34px;
+    }
+
+    .signoff-note {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .signature-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(22px, 4.6vw, 28px);
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      line-height: 1.1;
+      color: var(--pink-rose);
+      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+      margin-top: 2px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      width: 100%;
+      margin-top: 6px;
+    }
+
+    .gallery-slot {
+      position: relative;
+      aspect-ratio: 2 / 3;
+      border-radius: 6px;
+      border: 2px solid #ffffff;
+      box-shadow:
+        0 0 0 1px rgba(201, 111, 137, 0.38),
+        0 6px 16px rgba(105, 58, 72, 0.14);
+      background: radial-gradient(circle at 40% 30%, #ffffff 0%, #fdf0f4 70%, #f8dce5 100%);
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gallery-slot:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 0 0 1.5px var(--pink-rose),
+        0 10px 22px rgba(105, 58, 72, 0.2);
+    }
+
+    .gallery-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .gallery-slot.has-photo img {
+      display: block;
+    }
+
+    .gallery-slot.has-photo .gallery-placeholder {
+      display: none;
+    }
+
+    .gallery-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px;
+      color: var(--pink-deep);
+      text-align: center;
+      opacity: 0.78;
+    }
+
+    .gallery-placeholder svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .gallery-placeholder span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 8.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      line-height: 1.3;
+    }
+
+    /* ── INTERNAL CARD ANIMATIONS ──────────────────────────────── */
+    @keyframes fadeUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes crossGlow {
+      0%, 100% { filter: drop-shadow(0 2px 3px rgba(156, 122, 31, 0.25)); }
+      50%      { filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.55)); }
+    }
+
+    @keyframes garlandBreeze {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50%      { transform: translateY(-4px) rotate(1.1deg); }
+    }
+
+    @keyframes leafFlutter {
+      0%, 100% { transform: rotate(-3deg) scale(1); }
+      50%      { transform: rotate(6deg) scale(1.02); }
+    }
+
+    @keyframes leafFlutterAlt {
+      0%, 100% { transform: rotate(3deg) scale(1); }
+      50%      { transform: rotate(-6deg) scale(0.99); }
+    }
+
+    #euc-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutter 1.8s ease-in-out infinite;
+    }
+
+    #olive-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutterAlt 2.1s ease-in-out infinite;
+    }
+
+    @keyframes bowSway {
+      0%, 100% { transform: translateX(-50%) rotate(0deg); }
+      50%      { transform: translateX(-50%) rotate(3deg); }
+    }
+
+    @keyframes foilSweep {
+      0%, 100% { background-position: 0% 50%; }
+      50%      { background-position: 100% 50%; }
+    }
+
+    @keyframes haloPulse {
+      0%, 100% {
+        box-shadow:
+          0 0 0 2px var(--pink-rose),
+          0 0 0 4.5px rgba(212, 175, 55, 0.32),
+          0 12px 28px rgba(105, 58, 72, 0.2);
+      }
+      50% {
+        box-shadow:
+          0 0 0 2px var(--pink-rose),
+          0 0 0 7px rgba(212, 175, 55, 0.45),
+          0 14px 34px rgba(201, 111, 137, 0.3);
+      }
+    }
+
+    @keyframes iconFloat {
+      0%, 100% { transform: translateY(0); }
+      50%      { transform: translateY(-4px); }
+    }
+
+    .header-block > * {
+      opacity: 0;
+      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .cross-icon    { animation: fadeUpIn 0.7s ease forwards, crossGlow 4s ease-in-out 0.8s infinite; animation-delay: 0.05s, 0.8s; }
+    .invite-kicker { animation-delay: 0.16s; }
+    .invite-title  { animation-delay: 0.28s; }
+    .invite-sub    { animation-delay: 0.38s; }
+    .baby-name {
+      background-size: 200% 100%;
+      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.5s forwards, foilSweep 6s ease-in-out 1.3s infinite;
+    }
+
+    .script-heading {
+      background-size: 200% 100%;
+      animation: foilSweep 6s ease-in-out infinite;
+    }
+
+    .centerpiece {
+      opacity: 0;
+      animation: fadeUpIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.62s forwards;
+    }
+
+    .garland-svg {
+      animation: garlandBreeze 5s ease-in-out infinite;
+    }
+
+    .ribbon-bow {
+      animation: bowSway 4.2s ease-in-out infinite;
+    }
+
+    .photo-circle {
+      animation: haloPulse 4.5s ease-in-out infinite;
+      transition: transform 0.25s ease;
+    }
+
+    .photo-circle:hover {
+      transform: scale(1.025);
+    }
+
+    .date-grid,
+    .countdown-wrap {
+      opacity: 0;
+      animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.78s forwards;
+    }
+
+    .venue-icon {
+      animation: iconFloat 4.2s ease-in-out infinite;
+    }
+
+    /* Scroll reveal for all lower sections & gallery */
+    .section-divider,
+    .venue-item,
+    .venue-sep,
+    .info-block,
+    .gallery-slot {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .section-divider.is-visible,
+    .venue-item.is-visible,
+    .venue-sep.is-visible,
+    .info-block.is-visible,
+    .gallery-slot.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gallery-slot:nth-child(1) { transition-delay: 0.08s; }
+    .gallery-slot:nth-child(2) { transition-delay: 0.2s; }
+    .gallery-slot:nth-child(3) { transition-delay: 0.32s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+
+    /* ── MOBILE RESPONSIVE (<= 600px) ──────────────────────────── */
+    @media (max-width: 600px) {
+      body {
+        padding: 0;
+        gap: 0;
+      }
+
+      .invitation-card {
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .invitation-card::before {
+        inset: 7px;
+      }
+
+      .invitation-card::after {
+        inset: 10px;
+      }
+
+      .card-content {
+        padding: 28px 24px 44px;
+      }
+
+      .corner-floral {
+        width: 86px;
+        height: 86px;
+        opacity: 0.62;
+      }
+
+      .side-florals-left,
+      .side-florals-right {
+        width: 42px;
+        height: 270px;
+        opacity: 0.45;
+      }
+
+      .invite-kicker {
+        font-size: 9px;
+        letter-spacing: 0.14em;
+      }
+
+      .invite-title {
+        font-size: 36px;
+      }
+
+      .baby-name {
+        font-size: 50px;
+        margin-top: 8px;
+      }
+
+      .centerpiece {
+        width: calc(100% + 48px);
+        margin: 4px -24px 6px;
+        height: 210px;
+      }
+
+      .photo-frame-wrap {
+        width: 158px;
+        height: 184px;
+      }
+
+      .photo-placeholder svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .photo-placeholder span {
+        font-size: 8.5px;
+      }
+
+      .ribbon-bow {
+        width: 58px;
+        height: 40px;
+        bottom: -15px;
+      }
+
+      .date-grid {
+        gap: 8px;
+        max-width: 100%;
+      }
+
+      .date-side {
+        font-size: 9.5px;
+        letter-spacing: 0.1em;
+        padding: 5px 2px;
+      }
+
+      .date-day {
+        font-size: 32px;
+      }
+
+      .countdown-num {
+        font-size: 21px;
+      }
+
+      .details-block {
+        gap: 28px;
+        margin-top: 26px;
+      }
+
+      .venues-section,
+      .info-section,
+      .closing-section {
+        max-width: 100%;
+        gap: 28px;
+        margin-top: 28px;
+      }
+
+      .venue-icon {
+        width: 38px;
+        height: 38px;
+      }
+
+      .venue-name {
+        font-size: 18.5px;
+      }
+
+      .venue-address {
+        font-size: 10.5px;
+      }
+
+      .info-copy {
+        font-size: 14.5px;
+        line-height: 1.56;
+        max-width: 100%;
+      }
+
+      .signature-name {
+        font-size: 20px;
+      }
+
+      .gallery-grid {
+        gap: 7px;
+      }
+    }
+
+    [contenteditable="true"]:not(.date-side) {
+      border-radius: 3px;
+      padding: 0 3px;
+      transition: background 0.15s ease, outline 0.15s ease;
+    }
+
+    .date-side[contenteditable="true"] {
+      transition: background 0.15s ease, outline 0.15s ease;
+    }
+
+    [contenteditable="true"]:hover {
+      background: rgba(242, 205, 217, 0.35);
+      outline: 1px dashed rgba(158, 75, 100, 0.45);
+    }
+
+    [contenteditable="true"]:focus {
+      background: rgba(255, 255, 255, 0.85);
+      outline: 1.5px solid var(--pink-rose);
+    }
+
+    #photo-input {
+      display: none;
+    }
+
+    /* ── WELCOME ENVELOPE & WAX SEAL OVERLAY ───────────────────── */
+    body.overlay-open {
+      overflow: hidden;
+      height: 100vh;
+      height: 100dvh;
+    }
+
+    body.overlay-open .header-block > *,
+    body.overlay-open .centerpiece,
+    body.overlay-open .date-grid,
+    body.overlay-open .countdown-wrap {
+      animation-play-state: paused;
+    }
+
+    .envelope-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-color: #fbf0f4;
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(255, 250, 244, 0.9) 0%, transparent 50%),
+        radial-gradient(circle at 80% 25%, rgba(247, 212, 224, 0.65) 0%, transparent 50%),
+        radial-gradient(circle at 50% 85%, rgba(223, 237, 228, 0.55) 0%, transparent 50%),
+        radial-gradient(circle at 50% 45%, #fffcfd 0%, #f5e2ea 100%);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.8s;
+    }
+
+    .envelope-overlay.is-opening {
+      opacity: 0;
+      transform: scale(1.05);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Overlay Header Above Envelope */
+    .overlay-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+      margin-bottom: 22px;
+      z-index: 2;
+    }
+
+    /* Realistic 3D folded paper envelope + garden florals */
+    .envelope-card {
+      position: relative;
+      width: min(100%, 380px);
+      flex-shrink: 0;
+      border-radius: 10px;
+      background: #f9eaf0;
+      border: 1px solid rgba(201, 111, 137, 0.35);
+      box-shadow:
+        0 28px 65px rgba(86, 48, 60, 0.22),
+        0 8px 20px rgba(86, 48, 60, 0.1);
+      overflow: hidden;
+    }
+
+    @media (max-width: 600px) {
+      .envelope-card {
+        width: min(100%, 340px);
+      }
+    }
+
+    .envelope-flap-lines {
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
+      position: relative;
+      z-index: 0;
+    }
+
+    .env-corner {
+      position: absolute;
+      width: 86px;
+      height: 86px;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.85;
+      animation: floralSway 4.5s ease-in-out infinite alternate;
+    }
+
+    .env-tl { top: 0; left: 0; transform-origin: top left; }
+    .env-tr { top: 0; right: 0; transform-origin: top right; animation-direction: alternate-reverse; }
+    .env-bl { bottom: 0; left: 0; width: 108px; height: 108px; transform-origin: bottom left; animation-direction: alternate-reverse; }
+    .env-br { bottom: 0; right: 0; width: 108px; height: 108px; transform-origin: bottom right; }
+
+    .overlay-garden-wreath {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+      transform: translateY(14px);
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 3;
+    }
+
+    .overlay-kicker {
+      position: relative;
+      z-index: 1;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+
+    .overlay-title {
+      position: relative;
+      z-index: 1;
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(44px, 10vw, 56px);
+      font-weight: 400;
+      line-height: 1.05;
+      padding: 4px 12px;
+      background: linear-gradient(135deg, #c96f89 0%, #8f3954 48%, #c78b59 100%);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: foilSweep 6s ease-in-out infinite;
+    }
+
+    .overlay-sub {
+      position: relative;
+      z-index: 1;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 16px;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: -6px;
+    }
+
+    .wax-seal-btn {
+      position: relative;
+      z-index: 1;
+      appearance: none;
+      border: none;
+      background: none;
+      padding: 0;
+      margin: 0;
+      width: 96px;
+      height: 96px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: sealPulse 2.6s ease-in-out infinite;
+      transition: transform 0.25s ease;
+    }
+
+    .wax-seal-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .wax-seal-btn:active {
+      transform: scale(0.95);
+    }
+
+    .wax-seal-svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 8px 18px rgba(143, 57, 84, 0.34));
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.05); }
+    }
+
+    .overlay-tap-hint {
+      position: relative;
+      z-index: 2;
+      margin-top: 22px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+      opacity: 0.85;
+      animation: hintFade 2.4s ease-in-out infinite;
+    }
+
+    @keyframes hintFade {
+      0%, 100% { opacity: 0.55; }
+      50%      { opacity: 1; }
+    }
+
+    /* ── PHOTO LIGHTBOX MODAL ──────────────────────────────────── */
+    .photo-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(34, 20, 26, 0.86);
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .photo-lightbox.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-frame {
+      position: relative;
+      max-width: min(92vw, 460px);
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transform: scale(0.94);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-lightbox.open .lightbox-frame {
+      transform: scale(1);
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 10px;
+      border: 4px solid #ffffff;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+      background: #fff9fb;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .lightbox-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .lightbox-btn:hover {
+      background: rgba(201, 111, 137, 0.65);
+      transform: scale(1.06);
+    }
+
+    .lightbox-counter {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      background: var(--pink-deep);
+      color: #ffffff;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    /* ── PHOTO LIGHTBOX MODAL ──────────────────────────────────── */
+    .photo-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(34, 20, 26, 0.86);
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .photo-lightbox.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+
+    .lightbox-frame {
+      position: relative;
+      max-width: min(92vw, 460px);
+      max-height: 82vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transform: scale(0.94);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-lightbox.open .lightbox-frame {
+      transform: scale(1);
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 74vh;
+      border-radius: 10px;
+      border: 4px solid #ffffff;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      object-fit: contain;
+      background: #fff9fb;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .lightbox-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .lightbox-btn:hover {
+      background: rgba(201, 111, 137, 0.65);
+      transform: scale(1.06);
+    }
+
+    .lightbox-counter {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      background: var(--pink-deep);
+      color: #ffffff;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    /* ── PRINT STYLES ──────────────────────────────────────────── */
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        min-height: auto;
+      }
+
+      .envelope-overlay,
+      .calendar-wrap,
+      .calendar-wrap,
+      .photo-lightbox,
+      .photo-lightbox,
+      .studio-backdrop,
+      .card-sparkle,
+      .card-petal {
+        display: none !important;
+      }
+
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+
+      .header-block > *,
+      .centerpiece,
+      .date-grid,
+      .countdown-wrap,
+      .section-divider,
+      .venue-item,
+      .venue-sep,
+      .info-block,
+      .gallery-slot {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .invitation-card {
+        width: 5.5in;
+        height: auto;
+        box-shadow: none;
+        border-radius: 0;
+        margin: 0 auto;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      [contenteditable="true"]:hover,
+      [contenteditable="true"]:focus {
+        background: transparent;
+        outline: none;
+      }
+    }
+  </style>
+</head>
+<body class="overlay-open">
+  <!-- Welcome Overlay -->
+  <div class="envelope-overlay" id="envelope-overlay" role="dialog" aria-modal="true" aria-label="Baptism Invitation Welcome">
+    <!-- Floating garden petals behind envelope -->
+    <div class="petal petal-1"></div>
+    <div class="petal petal-3"></div>
+    <div class="petal petal-5"></div>
+    <div class="petal petal-6"></div>
+
+    <!-- Welcome Text Above Envelope -->
+    <div class="overlay-header">
+      <p class="overlay-kicker">Baptism of Ava Lucia</p>
+      <h2 class="overlay-title">You Are Invited</h2>
+      <p class="overlay-sub">Saturday, December 19, 2026</p>
+    </div>
+
+    <div class="envelope-card">
+      <!-- Realistic 3D Folded Paper Envelope Geometry -->
+      <svg class="envelope-flap-lines" viewBox="0 0 400 280" aria-hidden="true">
+        <defs>
+          <linearGradient id="envTopFlap" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="100%" stop-color="#f8e5ec" />
+          </linearGradient>
+          <linearGradient id="envBottomPocket" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#fff8fa" />
+            <stop offset="100%" stop-color="#f3d7e2" />
+          </linearGradient>
+          <filter id="flapShadow" x="-10%" y="-10%" width="120%" height="130%">
+            <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#56303c" flood-opacity="0.16" />
+          </filter>
+        </defs>
+        <!-- Left & Right Folded Side Flaps -->
+        <polygon points="0,0 200,156 0,280" fill="#f7e3eb" />
+        <polygon points="400,0 200,156 400,280" fill="#f5dde7" />
+        <!-- Bottom Folded Pocket -->
+        <polygon points="0,280 200,142 400,280" fill="url(#envBottomPocket)" stroke="#e2b9c7" stroke-width="1" />
+        <!-- Top Triangular Envelope Flap (tip at y=156, 56% height) -->
+        <polygon points="0,0 400,0 200,156" fill="url(#envTopFlap)" stroke="#d4af37" stroke-width="1" stroke-opacity="0.65" filter="url(#flapShadow)" />
+
+        <!-- Garden Floral Corners Locked Directly in Envelope SVG Coordinates -->
+        <g opacity="0.88">
+          <!-- Top-Left -->
+          <g transform="translate(0, 0) scale(0.75)">
+            <use href="#euc-leaf" transform="translate(10, 16) rotate(32) scale(1.05)" fill="url(#leafLight)" />
+            <use href="#olive-leaf" transform="translate(30, 6) rotate(12) scale(1.0)" fill="url(#leafMid)" />
+            <use href="#euc-leaf" transform="translate(6, 46) rotate(68) scale(0.92)" fill="url(#leafDeep)" />
+            <use href="#olive-leaf" transform="translate(18, 62) rotate(52) scale(0.95)" fill="url(#leafLight)" />
+            <use href="#babys-breath" transform="translate(52, 24) rotate(48) scale(0.82)" />
+            <use href="#rose-bloom" transform="translate(18, 18) scale(0.84) rotate(14)" />
+            <use href="#ivory-blossom" transform="translate(48, 12) scale(0.74) rotate(-18)" />
+          </g>
+          <!-- Top-Right -->
+          <g transform="translate(400, 0) scale(-0.75, 0.75)">
+            <use href="#euc-leaf" transform="translate(10, 18) rotate(36) scale(1.02)" fill="url(#leafMid)" />
+            <use href="#olive-leaf" transform="translate(32, 8) rotate(16) scale(0.98)" fill="url(#leafLight)" />
+            <use href="#euc-leaf" transform="translate(6, 48) rotate(72) scale(0.88)" fill="url(#leafLight)" />
+            <use href="#olive-leaf" transform="translate(20, 62) rotate(54) scale(0.92)" fill="url(#leafDeep)" />
+            <use href="#babys-breath" transform="translate(44, 26) rotate(52) scale(0.78)" />
+            <use href="#ivory-blossom" transform="translate(20, 20) scale(0.82) rotate(22)" />
+            <use href="#rose-bloom" transform="translate(46, 12) scale(0.7) rotate(-14)" />
+          </g>
+          <!-- Bottom-Left -->
+          <g transform="translate(0, 280) scale(0.9, -0.9)">
+            <use href="#euc-leaf" transform="translate(10, 16) rotate(28) scale(1.08)" fill="url(#leafMid)" />
+            <use href="#olive-leaf" transform="translate(36, 8) rotate(10) scale(1.02)" fill="url(#leafDeep)" />
+            <use href="#euc-leaf" transform="translate(6, 48) rotate(66) scale(0.95)" fill="url(#leafLight)" />
+            <use href="#olive-leaf" transform="translate(20, 64) rotate(48) scale(0.94)" fill="url(#leafMid)" />
+            <use href="#babys-breath" transform="translate(54, 24) rotate(42) scale(0.84)" />
+            <use href="#rose-bloom" transform="translate(20, 20) scale(0.86) rotate(-16)" />
+            <use href="#ivory-blossom" transform="translate(50, 14) scale(0.76) rotate(15)" />
+          </g>
+          <!-- Bottom-Right -->
+          <g transform="translate(400, 280) scale(-0.9, -0.9)">
+            <use href="#euc-leaf" transform="translate(10, 16) rotate(30) scale(1.06)" fill="url(#leafLight)" />
+            <use href="#olive-leaf" transform="translate(34, 8) rotate(12) scale(1.0)" fill="url(#leafMid)" />
+            <use href="#euc-leaf" transform="translate(6, 46) rotate(64) scale(0.94)" fill="url(#leafDeep)" />
+            <use href="#olive-leaf" transform="translate(18, 62) rotate(50) scale(0.92)" fill="url(#leafLight)" />
+            <use href="#babys-breath" transform="translate(52, 24) rotate(46) scale(0.82)" />
+            <use href="#rose-bloom" transform="translate(18, 18) scale(0.84) rotate(18)" />
+            <use href="#ivory-blossom" transform="translate(48, 12) scale(0.74) rotate(-20)" />
+          </g>
+        </g>
+      </svg>
+
+      <!-- Wax Seal on the Tip of the Envelope Flap -->
+      <div class="overlay-garden-wreath">
+        <button type="button" class="wax-seal-btn" id="wax-seal-btn" aria-label="Tap the seal to open invitation">
+          <svg class="wax-seal-svg" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="waxGrad" cx="38%" cy="32%" r="68%">
+                <stop offset="0%" stop-color="#f2b8cb" />
+                <stop offset="45%" stop-color="#d27391" />
+                <stop offset="85%" stop-color="#a54966" />
+                <stop offset="100%" stop-color="#7f3049" />
+              </radialGradient>
+              <linearGradient id="sealGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8e8a6" />
+                <stop offset="50%" stop-color="#d4af37" />
+                <stop offset="100%" stop-color="#a9821d" />
+              </linearGradient>
+            </defs>
+            <!-- Organic Scalloped Wax Seal Edge -->
+            <path
+              d="M60,6 C68,6 73,10 80,12 C87,14 94,14 99,20 C104,26 105,33 108,40 C111,47 115,52 114,60 C113,68 110,74 107,81 C104,88 103,95 97,100 C91,105 84,105 77,108 C70,111 66,115 58,114 C50,113 44,110 37,107 C30,104 23,103 18,97 C13,91 14,84 11,77 C8,70 5,65 6,57 C7,49 10,43 13,36 C16,29 17,22 23,17 C29,12 36,12 43,9 C50,6 52,6 60,6 Z"
+              fill="url(#waxGrad)"
+            />
+            <!-- Embossed Inner Ring -->
+            <circle cx="60" cy="60" r="39" fill="none" stroke="url(#sealGold)" stroke-width="1.6" stroke-opacity="0.85" />
+            <circle cx="60" cy="60" r="34" fill="none" stroke="#ffffff" stroke-width="0.7" stroke-opacity="0.35" />
+            <!-- Embossed Gold Cross -->
+            <path d="M56.5,36 H63.5 V54 H79 V61 H63.5 V85 H56.5 V61 H41 V54 H56.5 Z" fill="url(#sealGold)" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <p class="overlay-tap-hint">Tap the seal to continue</p>
+  </div>
+
+  <div class="studio-backdrop" aria-hidden="true">
+    <div class="bokeh bokeh-1"></div>
+    <div class="bokeh bokeh-2"></div>
+    <div class="bokeh bokeh-3"></div>
+    <div class="bokeh bokeh-4"></div>
+    <div class="petal petal-1"></div>
+    <div class="petal petal-2"></div>
+    <div class="petal petal-3"></div>
+    <div class="petal petal-4"></div>
+    <div class="petal petal-5"></div>
+    <div class="petal petal-6"></div>
+    <div class="petal petal-7"></div>
+    <div class="petal petal-8"></div>
+  </div>
+
+  <input type="file" id="photo-input" accept="image/*" />
+
+  <main class="invitation-card" aria-label="Baptism Invitation for Ava Lucia">
+    <!-- Fixed & Gently Moving Card Background -->
+    <div class="card-bg-layer" aria-hidden="true">
+      <div class="card-bg-sticky">
+        <!-- Cotton watercolor paper grain & painterly watercolor washes -->
+        <svg class="paper-texture" viewBox="0 0 500 710" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <filter id="cottonPaper" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" seed="12" result="noise" />
+          <feDiffuseLighting in="noise" lighting-color="#fff8fa" surfaceScale="1.35" result="paper">
+            <feDistantLight azimuth="45" elevation="62" />
+          </feDiffuseLighting>
+        </filter>
+        <!-- Organic Watercolor Pigment Edge Filter -->
+        <filter id="watercolorEdge" x="-25%" y="-25%" width="150%" height="150%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="4" seed="7" result="wcNoise" />
+          <feDisplacementMap in="SourceGraphic" in2="wcNoise" scale="28" xChannelSelector="R" yChannelSelector="G" result="displaced" />
+          <feGaussianBlur in="displaced" stdDeviation="4.5" result="blurred" />
+          <feMerge>
+            <feMergeNode in="blurred" />
+          </feMerge>
+        </filter>
+        <filter id="washBlur" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="14" />
+        </filter>
+      </defs>
+
+      <!-- Cotton cardstock grain -->
+      <rect width="500" height="710" filter="url(#cottonPaper)" opacity="0.45" />
+
+      <!-- Soft ambient corner blooms -->
+      <g filter="url(#washBlur)" opacity="0.42">
+        <ellipse cx="45" cy="55" rx="135" ry="90" fill="#f4c7d7" />
+        <ellipse cx="465" cy="80" rx="115" ry="75" fill="#d4e5db" />
+        <ellipse cx="435" cy="660" rx="145" ry="85" fill="#f2c4d5" />
+        <ellipse cx="75" cy="675" rx="135" ry="78" fill="#d9e7df" />
+      </g>
+
+      <!-- Painterly watercolor washes with organic displaced edges -->
+      <g filter="url(#watercolorEdge)">
+        <!-- Top-left blush wash -->
+        <path d="M-20,-10 C55,-5 125,25 145,75 C115,95 45,105 -20,125 Z" fill="#f3c5d5" opacity="0.52" />
+        <path d="M-15,-15 C35,5 85,35 95,62 C65,78 20,70 -15,82 Z" fill="#e9a9bf" opacity="0.32" />
+
+        <!-- Top-right sage & blush mist -->
+        <path d="M520,-10 C435,-5 385,30 375,78 C410,95 470,90 520,115 Z" fill="#d5e6dc" opacity="0.5" />
+        <path d="M520,15 C465,30 430,52 435,84 C465,92 495,88 520,98 Z" fill="#f4cedb" opacity="0.35" />
+
+        <!-- Bottom-left & bottom-right layered watercolor strokes -->
+        <path d="M-20,635 C65,610 155,645 230,668 C175,695 85,725 -20,725 Z" fill="#f1c3d3" opacity="0.58" />
+        <path d="M-15,665 C55,648 135,668 185,692 C125,712 45,725 -15,720 Z" fill="#e5a7bd" opacity="0.34" />
+        <path d="M520,618 C430,612 345,642 265,672 C340,705 435,725 520,725 Z" fill="#d2e3d9" opacity="0.56" />
+        <path d="M520,655 C445,642 370,668 310,695 C385,715 460,725 520,720 Z" fill="#f2c8d7" opacity="0.44" />
+      </g>
+    </svg>
+
+    <!-- Gold foil speckles -->
+    <svg class="gold-speckles" viewBox="0 0 540 778" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="48" cy="46" r="2.2" fill="#d4af37" opacity="0.6" />
+      <circle cx="72" cy="64" r="1.4" fill="#c99e2c" opacity="0.5" />
+      <circle cx="36" cy="92" r="1.8" fill="#e5c76b" opacity="0.55" />
+      <circle cx="96" cy="40" r="1.3" fill="#d4af37" opacity="0.45" />
+      <circle cx="60" cy="118" r="2" fill="#d4af37" opacity="0.45" />
+      <circle cx="115" cy="95" r="1.2" fill="#c99e2c" opacity="0.4" />
+      <circle cx="478" cy="52" r="2" fill="#d4af37" opacity="0.5" />
+      <circle cx="496" cy="86" r="1.5" fill="#e5c76b" opacity="0.5" />
+      <circle cx="445" cy="42" r="1.2" fill="#c99e2c" opacity="0.4" />
+      <circle cx="64" cy="718" r="2.1" fill="#d4af37" opacity="0.55" />
+      <circle cx="94" cy="738" r="1.4" fill="#e5c76b" opacity="0.55" />
+      <circle cx="148" cy="726" r="1.6" fill="#d4af37" opacity="0.45" />
+      <circle cx="392" cy="732" r="1.9" fill="#d4af37" opacity="0.55" />
+      <circle cx="436" cy="714" r="1.3" fill="#c99e2c" opacity="0.45" />
+      <circle cx="482" cy="736" r="2.2" fill="#e5c76b" opacity="0.6" />
+    </svg>
+
+    <!-- Bottom watercolor waves -->
+    <svg class="bottom-wash" viewBox="0 0 540 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,78 C110,42 190,104 310,66 C400,38 475,72 540,48 L540,120 L0,120 Z" fill="#f2cdd9" opacity="0.42" />
+      <path d="M0,92 C140,68 240,115 385,82 C455,66 500,85 540,74 L540,120 L0,120 Z" fill="#d7e4dc" opacity="0.38" />
+    </svg>
+
+    <!-- Continuous falling floral petals inside card -->
+    <span class="card-petal cp-1"></span>
+    <span class="card-petal ivory cp-2"></span>
+    <span class="card-petal rose cp-3"></span>
+    <span class="card-petal cp-4"></span>
+    <span class="card-petal ivory cp-5"></span>
+    <span class="card-petal rose cp-6"></span>
+    <span class="card-petal cp-7"></span>
+    <span class="card-petal ivory cp-8"></span>
+    <span class="card-petal rose cp-9"></span>
+    <span class="card-petal cp-10"></span>
+    <span class="card-petal ivory cp-11"></span>
+    <span class="card-petal rose cp-12"></span>
+
+      <!-- 4 Corner florals pinned flush to each corner -->
+      <svg class="corner-floral corner-tl" viewBox="0 0 130 130" aria-hidden="true">
+        <g transform="translate(0, 0)">
+          <use href="#euc-leaf" transform="translate(10, 16) rotate(32) scale(1.05)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(30, 6) rotate(12) scale(1.0)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(6, 46) rotate(68) scale(0.92)" fill="url(#leafDeep)" />
+          <use href="#olive-leaf" transform="translate(18, 62) rotate(52) scale(0.95)" fill="url(#leafLight)" />
+          <use href="#euc-leaf" transform="translate(56, 8) rotate(22) scale(0.85)" fill="url(#leafMid)" />
+          <use href="#babys-breath" transform="translate(52, 24) rotate(48) scale(0.82)" />
+          <use href="#rose-bloom" transform="translate(18, 18) scale(0.82) rotate(14)" />
+          <use href="#ivory-blossom" transform="translate(48, 12) scale(0.72) rotate(-18)" />
+        </g>
+      </svg>
+
+      <svg class="corner-floral corner-tr" viewBox="0 0 130 130" aria-hidden="true">
+        <g transform="translate(130, 0) scale(-1, 1)">
+          <use href="#euc-leaf" transform="translate(10, 18) rotate(36) scale(1.02)" fill="url(#leafMid)" />
+          <use href="#olive-leaf" transform="translate(32, 8) rotate(16) scale(0.98)" fill="url(#leafLight)" />
+          <use href="#euc-leaf" transform="translate(6, 48) rotate(72) scale(0.88)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(20, 62) rotate(54) scale(0.92)" fill="url(#leafDeep)" />
+          <use href="#euc-leaf" transform="translate(58, 10) rotate(20) scale(0.84)" fill="url(#leafMid)" />
+          <use href="#babys-breath" transform="translate(44, 26) rotate(52) scale(0.78)" />
+          <use href="#ivory-blossom" transform="translate(20, 20) scale(0.8) rotate(22)" />
+          <use href="#rose-bloom" transform="translate(46, 12) scale(0.68) rotate(-14)" />
+        </g>
+      </svg>
+
+      <svg class="corner-floral corner-bl" viewBox="0 0 130 130" aria-hidden="true">
+        <g transform="translate(0, 130) scale(1, -1)">
+          <use href="#euc-leaf" transform="translate(10, 16) rotate(28) scale(1.08)" fill="url(#leafMid)" />
+          <use href="#olive-leaf" transform="translate(36, 8) rotate(10) scale(1.02)" fill="url(#leafDeep)" />
+          <use href="#euc-leaf" transform="translate(6, 48) rotate(66) scale(0.95)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(20, 64) rotate(48) scale(0.94)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(60, 10) rotate(18) scale(0.86)" fill="url(#leafLight)" />
+          <use href="#babys-breath" transform="translate(54, 24) rotate(42) scale(0.84)" />
+          <use href="#rose-bloom" transform="translate(20, 20) scale(0.84) rotate(-16)" />
+          <use href="#ivory-blossom" transform="translate(50, 14) scale(0.74) rotate(15)" />
+        </g>
+      </svg>
+
+      <svg class="corner-floral corner-br" viewBox="0 0 130 130" aria-hidden="true">
+        <g transform="translate(130, 130) scale(-1, -1)">
+          <use href="#euc-leaf" transform="translate(10, 16) rotate(30) scale(1.06)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(34, 8) rotate(12) scale(1.0)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(6, 46) rotate(64) scale(0.94)" fill="url(#leafDeep)" />
+          <use href="#olive-leaf" transform="translate(18, 62) rotate(50) scale(0.92)" fill="url(#leafLight)" />
+          <use href="#euc-leaf" transform="translate(58, 10) rotate(20) scale(0.84)" fill="url(#leafMid)" />
+          <use href="#babys-breath" transform="translate(52, 24) rotate(46) scale(0.82)" />
+          <use href="#rose-bloom" transform="translate(18, 18) scale(0.82) rotate(18)" />
+          <use href="#ivory-blossom" transform="translate(48, 12) scale(0.72) rotate(-20)" />
+        </g>
+      </svg>
+
+      <!-- Left side-edge botanical vine -->
+      <svg class="side-florals-left" viewBox="0 0 68 360" aria-hidden="true">
+        <path d="M6,10 Q28,95 14,180 Q4,265 18,350" fill="none" stroke="#7c9686" stroke-width="1.3" stroke-opacity="0.7" />
+        <use href="#olive-leaf" transform="translate(8, 22) rotate(28) scale(0.9)" fill="url(#leafDeep)" />
+        <use href="#euc-leaf" transform="translate(10, 48) rotate(34) scale(0.9)" fill="url(#leafLight)" />
+        <use href="#olive-leaf" transform="translate(16, 86) rotate(18) scale(0.95)" fill="url(#leafMid)" />
+        <use href="#euc-leaf" transform="translate(18, 108) rotate(42) scale(0.86)" fill="url(#leafLight)" />
+        <use href="#euc-leaf" transform="translate(12, 132) rotate(-28) scale(0.88)" fill="url(#leafDeep)" />
+        <use href="#babys-breath" transform="translate(16, 156) rotate(45) scale(0.78)" />
+        <use href="#rose-bloom" transform="translate(12, 176) scale(0.74) rotate(16)" />
+        <use href="#ivory-blossom" transform="translate(18, 208) scale(0.72) rotate(-18)" />
+        <use href="#olive-leaf" transform="translate(14, 226) rotate(-18) scale(0.9)" fill="url(#leafDeep)" />
+        <use href="#euc-leaf" transform="translate(10, 242) rotate(36) scale(0.92)" fill="url(#leafLight)" />
+        <use href="#olive-leaf" transform="translate(14, 282) rotate(14) scale(0.9)" fill="url(#leafMid)" />
+        <use href="#euc-leaf" transform="translate(10, 332) rotate(-22) scale(0.86)" fill="url(#leafLight)" />
+        <use href="#rose-bloom" transform="translate(8, 312) scale(0.58) rotate(-20)" />
+      </svg>
+
+      <!-- Right side-edge botanical vine -->
+      <svg class="side-florals-right" viewBox="0 0 68 360" aria-hidden="true">
+        <g transform="translate(68, 0) scale(-1, 1)">
+          <path d="M6,10 Q26,105 12,190 Q6,275 18,350" fill="none" stroke="#7c9686" stroke-width="1.3" stroke-opacity="0.7" />
+          <use href="#euc-leaf" transform="translate(8, 20) rotate(34) scale(0.88)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(12, 42) rotate(22) scale(0.92)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(14, 84) rotate(36) scale(0.88)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(16, 102) rotate(-16) scale(0.88)" fill="url(#leafDeep)" />
+          <use href="#rose-bloom" transform="translate(10, 118) scale(0.66) rotate(24)" />
+          <use href="#euc-leaf" transform="translate(14, 154) rotate(-24) scale(0.9)" fill="url(#leafDeep)" />
+          <use href="#babys-breath" transform="translate(18, 184) rotate(42) scale(0.8)" />
+          <use href="#ivory-blossom" transform="translate(16, 204) scale(0.78) rotate(14)" />
+          <use href="#rose-bloom" transform="translate(12, 236) scale(0.72) rotate(-16)" />
+          <use href="#olive-leaf" transform="translate(14, 258) rotate(26) scale(0.92)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(10, 274) rotate(32) scale(0.9)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(14, 314) rotate(16) scale(0.88)" fill="url(#leafMid)" />
+          <use href="#euc-leaf" transform="translate(10, 336) rotate(-20) scale(0.85)" fill="url(#leafDeep)" />
+          <use href="#euc-leaf" transform="translate(10, 274) rotate(32) scale(0.9)" fill="url(#leafLight)" />
+          <use href="#olive-leaf" transform="translate(14, 314) rotate(16) scale(0.88)" fill="url(#leafMid)" />
+        </g>
+      </svg>
+      </div>
+      </div>
+    </div>
+
+    <div class="card-content">
+      <!-- Top Header -->
+      <header class="header-block">
+        <!-- Metallic Gold Cross -->
+        <svg class="cross-icon" viewBox="0 0 60 80" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldCrossGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f7e6a3" />
+              <stop offset="45%" stop-color="#d4af37" />
+              <stop offset="75%" stop-color="#b58d22" />
+              <stop offset="100%" stop-color="#f0d784" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M25 4 H35 V24 H54 V34 H35 V76 H25 V34 H6 V24 H25 Z"
+            fill="url(#goldCrossGrad)"
+            stroke="#9c7a1f"
+            stroke-width="0.8"
+          />
+        </svg>
+
+        <p class="invite-kicker">Come and celebrate with us the</p>
+        <h1 class="invite-title">BAPTISM</h1>
+        <p class="invite-sub">of our daughter</p>
+        <p class="baby-name">Ava Lucia</p>
+      </header>
+
+      <!-- Centerpiece: Floral Garland + Circular Photo Frame + Ribbon Bow -->
+      <section class="centerpiece" aria-label="Baby photo and floral wreath">
+        <svg class="garland-svg" viewBox="0 0 540 250" aria-hidden="true">
+          <defs>
+            <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#dbe6df" />
+              <stop offset="60%" stop-color="#b4c8bc" />
+              <stop offset="100%" stop-color="#8ea899" />
+            </linearGradient>
+            <linearGradient id="leafMid" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#b7cbbd" />
+              <stop offset="55%" stop-color="#88a393" />
+              <stop offset="100%" stop-color="#617d6d" />
+            </linearGradient>
+            <linearGradient id="leafDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8aa393" />
+              <stop offset="100%" stop-color="#516c5c" />
+            </linearGradient>
+            <linearGradient id="leafMist" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#e3ece6" stop-opacity="0.7" />
+              <stop offset="100%" stop-color="#adc2b5" stop-opacity="0.9" />
+            </linearGradient>
+            <radialGradient id="petalOuter" cx="45%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#fff4f7" />
+              <stop offset="55%" stop-color="#f7d0dd" />
+              <stop offset="100%" stop-color="#e59db5" />
+            </radialGradient>
+            <radialGradient id="petalMid" cx="45%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#fce3ec" />
+              <stop offset="60%" stop-color="#e9a4bb" />
+              <stop offset="100%" stop-color="#ce7795" />
+            </radialGradient>
+            <radialGradient id="petalInner" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#f3b7cb" />
+              <stop offset="65%" stop-color="#cf7392" />
+              <stop offset="100%" stop-color="#a84e6d" />
+            </radialGradient>
+            <radialGradient id="ivoryPetal" cx="45%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="70%" stop-color="#fdf0f4" />
+              <stop offset="100%" stop-color="#eed0da" />
+            </radialGradient>
+            <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+              <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#693a48" flood-opacity="0.14" />
+            </filter>
+            <g id="euc-leaf">
+              <path d="M0,0 C8,-12 24,-14 32,0 C24,14 8,12 0,0 Z" />
+              <path d="M2,0 Q16,-1 29,0" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.8" />
+            </g>
+            <g id="olive-leaf">
+              <path d="M0,0 C10,-7 26,-6 36,0 C26,6 10,7 0,0 Z" />
+              <path d="M2,0 L33,0" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.7" />
+            </g>
+            <g id="rose-bloom" filter="url(#softShadow)">
+              <path d="M0,-24 C14,-25 24,-14 21,-2 C27,6 20,21 7,21 C1,27 -15,24 -19,12 C-27,5 -24,-12 -12,-18 C-8,-24 -3,-25 0,-24 Z" fill="url(#petalOuter)" />
+              <path d="M-19,-8 C-23,-18 -10,-26 0,-21 C10,-26 22,-16 19,-5" fill="none" stroke="#fff8fa" stroke-width="1" stroke-opacity="0.75" />
+              <path d="M-14,-4 C-16,-15 -4,-19 4,-14 C15,-14 19,-1 12,8 C13,17 -2,20 -10,13 C-18,11 -18,1 -14,-4 Z" fill="url(#petalMid)" />
+              <path d="M-11,-7 C-4,-15 9,-13 13,-4" fill="none" stroke="#fdeaf0" stroke-width="0.9" stroke-opacity="0.7" />
+              <path d="M-12,7 C-6,16 8,15 12,6" fill="none" stroke="#b96380" stroke-width="0.8" stroke-opacity="0.35" />
+              <path d="M-8,-1 C-9,-9 2,-12 7,-6 C11,-1 7,9 -1,9 C-8,9 -11,3 -8,-1 Z" fill="url(#petalInner)" />
+              <path d="M-4,-3 C-1,-7 5,-5 5,0 C5,5 -2,6 -5,2 C-6,0 -5,-2 -4,-3 Z" fill="#9c4362" />
+              <path d="M-3,-2 C0,-5 4,-3 3,1" fill="none" stroke="#fce8ef" stroke-width="0.9" stroke-linecap="round" />
+            </g>
+            <g id="ivory-blossom" filter="url(#softShadow)">
+              <ellipse cx="0" cy="-9" rx="6.5" ry="8.5" fill="url(#ivoryPetal)" />
+              <ellipse cx="8.5" cy="-2.8" rx="6.5" ry="8.5" transform="rotate(72 8.5 -2.8)" fill="url(#ivoryPetal)" />
+              <ellipse cx="5.2" cy="7.5" rx="6.5" ry="8.5" transform="rotate(144 5.2 7.5)" fill="url(#ivoryPetal)" />
+              <ellipse cx="-5.2" cy="7.5" rx="6.5" ry="8.5" transform="rotate(216 -5.2 7.5)" fill="url(#ivoryPetal)" />
+              <ellipse cx="-8.5" cy="-2.8" rx="6.5" ry="8.5" transform="rotate(288 -8.5 -2.8)" fill="url(#ivoryPetal)" />
+              <circle cx="0" cy="0" r="4.2" fill="#e5c158" />
+              <circle cx="-1.2" cy="-1" r="1.1" fill="#fff6d1" />
+              <circle cx="1.6" cy="0.8" r="1" fill="#b88e24" />
+            </g>
+            <g id="babys-breath">
+              <path d="M0,0 Q12,-10 24,-18 M12,-10 Q18,-2 26,-3 M8,-6 Q6,-18 12,-24" fill="none" stroke="#8da697" stroke-width="0.9" stroke-opacity="0.8" />
+              <circle cx="24" cy="-18" r="2.6" fill="#ffffff" stroke="#ebd1da" stroke-width="0.6" />
+              <circle cx="26" cy="-3" r="2.3" fill="#fff8fa" stroke="#ebd1da" stroke-width="0.6" />
+              <circle cx="12" cy="-24" r="2.4" fill="#ffffff" stroke="#ebd1da" stroke-width="0.6" />
+              <circle cx="18" cy="-12" r="1.8" fill="#fff9fb" />
+              <circle cx="24" cy="-18" r="0.8" fill="#dfc06b" />
+              <circle cx="12" cy="-24" r="0.8" fill="#dfc06b" />
+            </g>
+            <g id="floral-wave-left">
+              <use href="#euc-leaf" transform="translate(26, 76) rotate(24) scale(1.1)" fill="url(#leafMist)" />
+              <use href="#olive-leaf" transform="translate(88, 168) rotate(-145) scale(1.2)" fill="url(#leafMist)" />
+              <use href="#euc-leaf" transform="translate(152, 118) rotate(-132) scale(1.15)" fill="url(#leafMist)" />
+              <use href="#euc-leaf" transform="translate(174, 178) rotate(138) scale(1.05)" fill="url(#leafMist)" />
+              <path d="M-12,84 C45,78 65,152 122,148 C154,146 168,124 184,102" fill="none" stroke="#6f8a7a" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M2,102 C56,112 72,166 132,166 C158,166 172,174 184,186" fill="none" stroke="#7d9687" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M108,146 C136,120 156,82 180,66" fill="none" stroke="#789282" stroke-width="1.25" stroke-linecap="round" />
+              <use href="#olive-leaf" transform="translate(4, 82) rotate(168) scale(0.95)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(22, 78) rotate(-160) scale(0.92)" fill="url(#leafMid)" />
+              <use href="#euc-leaf" transform="translate(44, 90) rotate(155) scale(1.0)" fill="url(#leafDeep)" />
+              <use href="#olive-leaf" transform="translate(56, 114) rotate(-145) scale(1.0)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(72, 134) rotate(132) scale(1.08)" fill="url(#leafMid)" />
+              <use href="#euc-leaf" transform="translate(92, 152) rotate(162) scale(1.05)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(106, 166) rotate(148) scale(1.05)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(126, 164) rotate(-168) scale(1.0)" fill="url(#leafMid)" />
+              <use href="#euc-leaf" transform="translate(148, 154) rotate(136) scale(1.05)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(166, 174) rotate(126) scale(1.0)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(142, 110) rotate(-122) scale(1.0)" fill="url(#leafMid)" />
+              <use href="#euc-leaf" transform="translate(158, 90) rotate(-136) scale(1.05)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(174, 72) rotate(-122) scale(1.0)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(116, 112) rotate(-142) scale(0.92)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(16, 114) rotate(145) scale(1.0)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(42, 134) rotate(168) scale(0.96)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(104, 102) rotate(-162) scale(0.94)" fill="url(#leafMid)" />
+              <use href="#babys-breath" transform="translate(146, 84) rotate(-26)" />
+              <use href="#babys-breath" transform="translate(78, 154) rotate(138) scale(0.9)" />
+              <use href="#babys-breath" transform="translate(30, 86) rotate(-135) scale(0.8)" />
+              <circle cx="164" cy="94" r="2.2" fill="#d4af37" opacity="0.85" />
+              <circle cx="152" cy="166" r="2.0" fill="#d4af37" opacity="0.82" />
+              <circle cx="62" cy="126" r="2.1" fill="#e5c76b" opacity="0.85" />
+              <use href="#rose-bloom" transform="translate(26, 94) scale(0.76) rotate(18)" />
+              <use href="#ivory-blossom" transform="translate(56, 108) scale(0.78) rotate(-12)" />
+              <use href="#rose-bloom" transform="translate(88, 134) scale(1.08) rotate(-20)" />
+              <use href="#ivory-blossom" transform="translate(120, 146) scale(0.84) rotate(24)" />
+              <use href="#rose-bloom" transform="translate(144, 132) scale(0.98) rotate(12)" />
+              <use href="#ivory-blossom" transform="translate(154, 104) scale(0.86) rotate(-18)" />
+            </g>
+            <g id="floral-wave-right">
+              <use href="#euc-leaf" transform="translate(370, 82) rotate(-42) scale(1.12)" fill="url(#leafMist)" />
+              <use href="#olive-leaf" transform="translate(418, 72) rotate(-18) scale(1.18)" fill="url(#leafMist)" />
+              <use href="#euc-leaf" transform="translate(476, 154) rotate(36) scale(1.1)" fill="url(#leafMist)" />
+              <use href="#euc-leaf" transform="translate(364, 168) rotate(48) scale(1.02)" fill="url(#leafMist)" />
+              <path d="M356,142 C376,112 396,86 432,88 C472,90 492,148 552,142" fill="none" stroke="#6f8a7a" stroke-width="1.8" stroke-linecap="round" />
+              <path d="M362,88 C392,76 420,104 456,126 C488,146 516,158 544,154" fill="none" stroke="#7d9687" stroke-width="1.4" stroke-linecap="round" />
+              <path d="M358,170 C384,152 408,128 438,108" fill="none" stroke="#789282" stroke-width="1.25" stroke-linecap="round" />
+              <use href="#olive-leaf" transform="translate(366, 70) rotate(-52) scale(1.0)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(384, 82) rotate(-32) scale(1.05)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(408, 80) rotate(-14) scale(1.05)" fill="url(#leafMid)" />
+              <use href="#olive-leaf" transform="translate(432, 78) rotate(8) scale(1.05)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(454, 88) rotate(28) scale(1.0)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(368, 174) rotate(52) scale(0.95)" fill="url(#leafMid)" />
+              <use href="#olive-leaf" transform="translate(388, 156) rotate(32) scale(1.02)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(408, 142) rotate(14) scale(0.98)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(452, 128) rotate(38) scale(1.08)" fill="url(#leafMid)" />
+              <use href="#olive-leaf" transform="translate(474, 146) rotate(22) scale(1.02)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(494, 158) rotate(12) scale(1.0)" fill="url(#leafLight)" />
+              <use href="#euc-leaf" transform="translate(514, 134) rotate(-18) scale(0.95)" fill="url(#leafMid)" />
+              <use href="#olive-leaf" transform="translate(528, 152) rotate(8) scale(0.92)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(466, 162) rotate(28) scale(0.96)" fill="url(#leafDeep)" />
+              <use href="#euc-leaf" transform="translate(422, 118) rotate(-32) scale(0.92)" fill="url(#leafLight)" />
+              <use href="#olive-leaf" transform="translate(502, 112) rotate(-12) scale(0.95)" fill="url(#leafMid)" />
+              <use href="#babys-breath" transform="translate(384, 72) rotate(28) scale(0.92)" />
+              <use href="#babys-breath" transform="translate(476, 114) rotate(42) scale(0.88)" />
+              <use href="#babys-breath" transform="translate(386, 160) rotate(-25) scale(0.85)" />
+              <circle cx="378" cy="108" r="2.2" fill="#d4af37" opacity="0.85" />
+              <circle cx="446" cy="96" r="2.1" fill="#e5c76b" opacity="0.85" />
+              <circle cx="498" cy="142" r="2.0" fill="#d4af37" opacity="0.82" />
+              <use href="#ivory-blossom" transform="translate(388, 132) scale(0.88) rotate(14)" />
+              <use href="#rose-bloom" transform="translate(404, 102) scale(1.02) rotate(-14)" />
+              <use href="#ivory-blossom" transform="translate(432, 92) scale(0.8) rotate(-24)" />
+              <use href="#rose-bloom" transform="translate(456, 116) scale(1.1) rotate(22)" />
+              <use href="#ivory-blossom" transform="translate(486, 134) scale(0.78) rotate(12)" />
+              <use href="#rose-bloom" transform="translate(514, 146) scale(0.76) rotate(-18)" />
+            </g>
+          </defs>
+          <use href="#floral-wave-left" />
+          <use href="#floral-wave-right" />
+        </svg>
+
+        <!-- Circular Photo Carousel -->
+        <div class="photo-frame-wrap">
+          <div class="photo-circle" id="photo-circle" role="region" aria-label="Ava Lucia photo carousel" title="Tap to view next photo">
+            <img class="carousel-slide active" src="invitation/viber_image_2026-12-02_13-16-41-460.jpg" alt="Ava Lucia photo 1" fetchpriority="high" decoding="async" />
+            <img class="carousel-slide" src="invitation/viber_image_2026-12-02_13-24-51-791.jpg" alt="Ava Lucia photo 2" decoding="async" />
+            <img class="carousel-slide" src="invitation/viber_image_2026-12-02_13-24-52-165.jpg" alt="Ava Lucia photo 3" decoding="async" />
+          </div>
+
+          <!-- Satin Blush-Pink Ribbon Bow -->
+          <svg class="ribbon-bow" viewBox="0 0 100 68" aria-hidden="true">
+            <defs>
+              <linearGradient id="pinkRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f7c8d7" />
+                <stop offset="50%" stop-color="#dc8ba5" />
+                <stop offset="100%" stop-color="#b85f7c" />
+              </linearGradient>
+            </defs>
+            <!-- Tails -->
+            <path d="M46 28 L30 62 L40 57 L48 34 Z" fill="#c7718d" />
+            <path d="M54 28 L70 62 L60 57 L52 34 Z" fill="#b85f7c" />
+            <!-- Left Loop -->
+            <path d="M46 25 C28 8, 10 14, 14 29 C17 40, 34 36, 46 29 Z" fill="url(#pinkRibbon)" />
+            <!-- Right Loop -->
+            <path d="M54 25 C72 8, 90 14, 86 29 C83 40, 66 36, 54 29 Z" fill="url(#pinkRibbon)" />
+            <!-- Center Knot -->
+            <rect x="43" y="21" width="14" height="12" rx="5" fill="#ce7492" stroke="#ffffff" stroke-width="0.8" />
+          </svg>
+
+          <div class="carousel-dots" id="carousel-dots" aria-label="Choose photo">
+            <button type="button" class="carousel-dot active" aria-label="Photo 1"></button>
+            <button type="button" class="carousel-dot" aria-label="Photo 2"></button>
+            <button type="button" class="carousel-dot" aria-label="Photo 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Date, Time & Countdown -->
+      <footer class="details-block">
+        <div class="date-grid">
+          <div class="date-side">Saturday</div>
+          <div class="date-center">
+            <span class="date-month">DEC</span>
+            <span class="date-day">19</span>
+            <span class="date-year">2026</span>
+          </div>
+          <div class="date-side time-side" contenteditable="true" spellcheck="false">11:00 a.m.</div>
+        </div>
+
+        <div class="countdown-wrap" aria-live="polite">
+          <span class="countdown-label" id="countdown-label">Countdown to the Celebration</span>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-days">00</span>
+              <span class="countdown-unit">Days</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-hours">00</span>
+              <span class="countdown-unit">Hours</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-mins">00</span>
+              <span class="countdown-unit">Mins</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-secs">00</span>
+              <span class="countdown-unit">Secs</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add to Calendar -->
+        <div class="calendar-wrap" id="calendar-wrap">
+          <button type="button" class="calendar-btn" id="calendar-btn" aria-expanded="false" aria-controls="calendar-menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
+            </svg>
+            Add to Calendar
+          </button>
+          <div class="calendar-menu" id="calendar-menu" role="menu">
+            <a
+              class="calendar-option"
+              role="menuitem"
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Baptism+of+Ava+Lucia+M.+Cruz&dates=20261219T030000Z/20261219T070000Z&location=San+Antonio+de+Padua+Parish+Church%2C+VQG5%2BRF9%2C+Iba%2C+Poblacion%2C+Hagonoy%2C+Bulacan&details=Church+Ceremony+(11%3A00+AM)%3A+San+Antonio+de+Padua+Parish+Church%2C+Hagonoy%2C+Bulacan%0AReception+(12%3A00+NN)%3A+Balai+Zoilo+Teresita+Private+Resort+and+Events+Place%2C+Purok+3%2C+Iba+O'este%2C+Calumpit%2C+Bulacan"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              Google Calendar
+            </a>
+            <button type="button" class="calendar-option" id="download-ics-btn" role="menuitem">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" />
+              </svg>
+              Apple / Outlook (.ics)
+            </button>
+          </div>
+        </div>
+
+        <!-- Church & Reception Details -->
+        <section class="venues-section" aria-label="Ceremony and Reception Details">
+          <div class="section-divider"><span>Venue Details</span></div>
+
+          <!-- Church Ceremony -->
+          <div class="venue-item">
+            <!-- Minimalist Church / Chapel Icon -->
+            <svg class="venue-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 3v5M13.5 5.5h5" />
+              <path d="M10 14l6-6 6 6" />
+              <path d="M8 14v13h16V14" />
+              <path d="M5 17l3-3M27 17l-3-3" />
+              <path d="M13.5 27v-5.5a2.5 2.5 0 0 1 5 0V27" />
+            </svg>
+            <span class="venue-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg>
+              Church Ceremony · 11:00 AM
+            </span>
+            <h2 class="venue-name">San Antonio de Padua Parish Church</h2>
+            <p class="venue-address">VQG5+RF9, Iba, Poblacion, Hagonoy, Bulacan</p>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/search/?api=1&query=San+Antonio+de+Padua+Parish+Church+VQG5%2BRF9+Iba+Poblacion+Hagonoy+Bulacan"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+              Open in Google Maps
+            </a>
+          </div>
+
+          <div class="venue-sep" aria-hidden="true"></div>
+
+          <!-- Reception -->
+          <div class="venue-item">
+            <!-- Minimalist Celebration / Clinking Glasses Icon -->
+            <svg class="venue-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 7l-1.5 7.5a3.8 3.8 0 0 0 3.7 4.5 3.8 3.8 0 0 0 3.7-4.5L13.4 7H9z" />
+              <path d="M11.2 19v7M8.5 26h5.4" />
+              <path d="M18.6 7l-1.5 7.5a3.8 3.8 0 0 0 3.7 4.5 3.8 3.8 0 0 0 3.7-4.5L23 7h-4.4z" />
+              <path d="M20.8 19v7M18.1 26h5.4" />
+              <path d="M16 3v2M12.5 4.2l1 1.3M19.5 4.2l-1 1.3" />
+            </svg>
+            <span class="venue-meta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" stroke-linecap="round" />
+              </svg>
+              Reception · 12:00 NN
+            </span>
+            <h2 class="venue-name">Balai Zoilo Teresita Private Resort and Events Place</h2>
+            <p class="venue-address">Purok 3, Iba O’este, Calumpit, 3003 Bulacan</p>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/search/?api=1&query=Balai+Zoilo+Teresita+Private+Resort+and+Events+Place+Purok+3+Iba+Oeste+Calumpit+3003+Bulacan"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                <circle cx="12" cy="11" r="2.2" />
+              </svg>
+              Open in Google Maps
+            </a>
+          </div>
+        </section>
+
+        <!-- Dress Code & RSVP Details -->
+        <section class="info-section" aria-label="Dress Code and RSVP">
+          <div class="section-divider"><span>Attire &amp; Reply</span></div>
+
+          <!-- Dress Code -->
+          <div class="info-block">
+            <!-- Minimalist Hanger / Attire Icon -->
+            <svg class="venue-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 7a2.5 2.5 0 1 0-2.5-2.5" />
+              <path d="M16 7v2.5" />
+              <path d="M16 9.5L4.5 18.5a1.5 1.5 0 0 0 .9 2.7h21.2a1.5 1.5 0 0 0 .9-2.7L16 9.5z" />
+              <path d="M11 25h10" />
+            </svg>
+            <h2 class="script-heading">Dress Code</h2>
+
+            <h3 class="info-subheading">Ninong &amp; Ninang</h3>
+            <div class="pastel-swatches" aria-hidden="true">
+              <span class="swatch" style="background:#ffffff;" title="White"></span>
+              <span class="swatch" style="background:#f8dce5;" title="Blush Pink"></span>
+              <span class="swatch" style="background:#dce8df;" title="Pastel Sage"></span>
+              <span class="swatch" style="background:#f5ead3;" title="Champagne"></span>
+              <span class="swatch" style="background:#e4dff2;" title="Soft Lavender"></span>
+            </div>
+            <p class="info-copy">
+              We kindly request our beloved godparents to wear white or pastel color semi-formal or smart casual attire for this special occasion. Your lovely presence and thoughtful participation will make our little one's baptism even more meaningful. We encourage you to choose an outfit that is neat, modest, and comfortable for the ceremony and celebration.
+            </p>
+
+            <h3 class="info-subheading" style="margin-top: 10px;">Guests</h3>
+            <p class="info-copy">
+              Our dear guests are welcome to wear any color of their choice in semi-formal or casual attire. We encourage everyone to dress comfortably while keeping their outfits neat and appropriate for this blessed occasion. Most importantly, come ready to share in the joy and love of this memorable day!
+            </p>
+          </div>
+
+          <div class="venue-sep" aria-hidden="true"></div>
+
+          <!-- RSVP -->
+          <div class="info-block">
+            <!-- Minimalist Envelope / Invitation Reply Icon -->
+            <svg class="venue-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="8" width="24" height="16" rx="2" />
+              <path d="M4.5 9.5L16 17.5l11.5-8" />
+              <path d="M16 12.2c.6-.8 1.8-.8 2.3 0 .4.7-.1 1.6-2.3 3-2.2-1.4-2.7-2.3-2.3-3 .5-.8 1.7-.8 2.3 0z" />
+            </svg>
+            <h2 class="script-heading">Rsvp</h2>
+            <p class="info-copy" contenteditable="true" spellcheck="false">
+              We would love to celebrate this special day with you! Kindly confirm your attendance by replying to this invitation before October 15. We look forward to sharing this blessed occasion and creating beautiful memories together!
+            </p>
+          </div>
+        </section>
+
+        <!-- Closing Message & 3-Photo Gallery -->
+        <section class="closing-section" aria-label="Closing Message and Photo Gallery">
+          <div class="section-divider"><span>With Love</span></div>
+
+          <div class="info-block">
+            <!-- Minimalist Heart / Sparkle Icon -->
+            <svg class="venue-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 26.5C16 26.5 5 19.8 5 12.2a5.8 5.8 0 0 1 11-2.5 5.8 5.8 0 0 1 11 2.5c0 7.6-11 14.3-11 14.3z" />
+              <path d="M16 4v2M22.5 5.5l-1 1.5M9.5 5.5l1 1.5" />
+            </svg>
+            <h2 class="script-heading">Can't Wait to See You!</h2>
+
+            <p class="info-copy">
+              We can't wait to share this beautiful and blessed day with you as our little one begins her journey of faith with God.
+            </p>
+            <p class="info-copy">
+              Your presence, love, and prayers will make this special milestone even more meaningful to our family. We look forward to celebrating this precious moment with you and creating memories we will cherish forever.
+            </p>
+
+            <p class="signoff-note">See you at my baptism!</p>
+            <p class="signature-name">Ava Lucia M. Cruz</p>
+
+            <div class="gallery-grid">
+              <div class="gallery-slot has-photo" role="button" tabindex="0" title="Tap to view photo 1">
+                <img src="invitation/viber_image_2026-12-02_13-16-41-460.jpg" alt="Ava Lucia photo 1" loading="lazy" decoding="async" />
+              </div>
+
+              <div class="gallery-slot has-photo" role="button" tabindex="0" title="Tap to view photo 2">
+                <img src="invitation/viber_image_2026-12-02_13-24-52-165.jpg" alt="Ava Lucia photo 2" loading="lazy" decoding="async" />
+              </div>
+
+              <div class="gallery-slot has-photo" role="button" tabindex="0" title="Tap to view photo 3">
+                <img src="invitation/viber_image_2026-12-02_13-24-51-791.jpg" alt="Ava Lucia photo 3" loading="lazy" decoding="async" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      <img class="lightbox-img" id="lightbox-img" alt="Ava Lucia full view" />
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+        <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next photo">&#8250;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      <img class="lightbox-img" id="lightbox-img" alt="Ava Lucia full view" />
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+        <button type="button" class="lightbox-btn" id="lightbox-next" aria-label="Next photo">&#8250;</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="invitation/Thoughtful_%20Beautiful%20Relaxing%20Music%20by%20Peder%20B.%20Helland%20%5BCT0nLaQbidc%5D.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script>
+    // Background Music (MP3) with gentle fade-in
+    const bgMusic = document.getElementById('bg-music');
+    const TARGET_VOLUME = 0.45;
+    let fadeTimer = null;
+
+    function fadeAudioTo(targetVol, durationMs = 1200) {
+      if (!bgMusic) return;
+      if (fadeTimer) clearInterval(fadeTimer);
+      const startVol = bgMusic.volume;
+      const steps = 24;
+      const stepTime = durationMs / steps;
+      let currentStep = 0;
+
+      fadeTimer = setInterval(() => {
+        currentStep += 1;
+        const progress = Math.min(1, currentStep / steps);
+        bgMusic.volume = Math.max(0, Math.min(1, startVol + (targetVol - startVol) * progress));
+        if (progress >= 1) {
+          clearInterval(fadeTimer);
+          fadeTimer = null;
+        }
+      }, stepTime);
+    }
+
+    function startBaptismMusic() {
+      if (!bgMusic) return;
+      bgMusic.volume = 0.02;
+      const playPromise = bgMusic.play();
+      if (playPromise && typeof playPromise.then === 'function') {
+        playPromise.then(() => {
+          fadeAudioTo(TARGET_VOLUME, 1500);
+        }).catch(() => {});
+      } else {
+        fadeAudioTo(TARGET_VOLUME, 1500);
+      }
+    }
+
+    // Welcome Wax-Seal Overlay
+    const envelopeOverlay = document.getElementById('envelope-overlay');
+    const waxSealBtn = document.getElementById('wax-seal-btn');
+
+    function openInvitation() {
+      if (!envelopeOverlay || envelopeOverlay.classList.contains('is-opening')) return;
+      startBaptismMusic();
+      envelopeOverlay.classList.add('is-opening');
+      document.body.classList.remove('overlay-open');
+      setTimeout(() => {
+        envelopeOverlay.remove();
+      }, 850);
+    }
+
+    if (waxSealBtn && envelopeOverlay) {
+      waxSealBtn.addEventListener('click', openInvitation);
+      envelopeOverlay.addEventListener('click', (e) => {
+        if (e.target === envelopeOverlay) openInvitation();
+      });
+    }
+
+    // Circular Photo Carousel (auto-plays + tap/click/swipe)
+    const photoCircle = document.getElementById('photo-circle');
+    const slides = Array.from(document.querySelectorAll('#photo-circle .carousel-slide'));
+    const dots = Array.from(document.querySelectorAll('#carousel-dots .carousel-dot'));
+    let currentSlide = 0;
+    let carouselTimer = null;
+
+    function showSlide(index) {
+      if (!slides.length) return;
+      currentSlide = (index + slides.length) % slides.length;
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+      dots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+    }
+
+    function resetCarouselTimer() {
+      if (carouselTimer) clearInterval(carouselTimer);
+      carouselTimer = setInterval(() => showSlide(currentSlide + 1), 5000);
+    }
+
+    if (photoCircle && slides.length > 1) {
+      photoCircle.addEventListener('click', () => {
+        showSlide(currentSlide + 1);
+        resetCarouselTimer();
+      });
+
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', (e) => {
+          e.stopPropagation();
+          showSlide(i);
+          resetCarouselTimer();
+        });
+      });
+
+      // Touch swipe support on mobile
+      let touchStartX = 0;
+      photoCircle.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].clientX;
+      }, { passive: true });
+      photoCircle.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 30) {
+          showSlide(dx < 0 ? currentSlide + 1 : currentSlide - 1);
+          resetCarouselTimer();
+        }
+      }, { passive: true });
+
+      resetCarouselTimer();
+    }
+
+    // Clickable bottom gallery photos -> full-screen lightbox viewer
+    const galleryImgs = Array.from(document.querySelectorAll('.gallery-slot img'));
+    const lightbox = document.getElementById('photo-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const lightboxPrev = document.getElementById('lightbox-prev');
+    const lightboxNext = document.getElementById('lightbox-next');
+    let lbIndex = 0;
+
+    function openLightbox(index) {
+      if (!galleryImgs.length || !lightbox) return;
+      lbIndex = (index + galleryImgs.length) % galleryImgs.length;
+      lightboxImg.src = galleryImgs[lbIndex].src;
+      lightboxImg.alt = galleryImgs[lbIndex].alt;
+      lightboxCounter.textContent = `${lbIndex + 1} / ${galleryImgs.length}`;
+      lightbox.classList.add('open');
+    }
+
+    function closeLightbox() {
+      if (lightbox) lightbox.classList.remove('open');
+    }
+
+    document.querySelectorAll('.gallery-slot').forEach((slot, i) => {
+      slot.addEventListener('click', () => openLightbox(i));
+      slot.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(i);
+        }
+      });
+    });
+
+    if (lightbox) {
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxPrev.addEventListener('click', (e) => { e.stopPropagation(); openLightbox(lbIndex - 1); });
+      lightboxNext.addEventListener('click', (e) => { e.stopPropagation(); openLightbox(lbIndex + 1); });
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+      });
+
+      let lbTouchX = 0;
+      lightbox.addEventListener('touchstart', (e) => { lbTouchX = e.changedTouches[0].clientX; }, { passive: true });
+      lightbox.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - lbTouchX;
+        if (Math.abs(dx) > 30) openLightbox(dx < 0 ? lbIndex + 1 : lbIndex - 1);
+      }, { passive: true });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') openLightbox(lbIndex - 1);
+        if (e.key === 'ArrowRight') openLightbox(lbIndex + 1);
+      });
+    }
+
+    // Add to Calendar menu & .ics generator
+    const calWrap = document.getElementById('calendar-wrap');
+    const calBtn = document.getElementById('calendar-btn');
+    const icsBtn = document.getElementById('download-ics-btn');
+
+    if (calWrap && calBtn) {
+      calBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = calWrap.classList.toggle('open');
+        calBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!calWrap.contains(e.target)) {
+          calWrap.classList.remove('open');
+          calBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    if (icsBtn) {
+      icsBtn.addEventListener('click', () => {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Ava Lucia Baptism Invitation//EN',
+          'CALSCALE:GREGORIAN',
+          'BEGIN:VEVENT',
+          'UID:ava-lucia-baptism-20261219@invitation',
+          'DTSTAMP:20261202T000000Z',
+          'DTSTART:20261219T030000Z',
+          'DTEND:20261219T070000Z',
+          'SUMMARY:Baptism of Ava Lucia M. Cruz',
+          'LOCATION:San Antonio de Padua Parish Church\\, VQG5+RF9\\, Iba\\, Poblacion\\, Hagonoy\\, Bulacan',
+          'DESCRIPTION:Church Ceremony (11:00 AM): San Antonio de Padua Parish Church\\nReception (12:00 NN): Balai Zoilo Teresita Private Resort and Events Place\\, Purok 3\\, Iba O\'este\\, Calumpit\\, 3003 Bulacan',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Ava_Lucia_Baptism.ics';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        calWrap.classList.remove('open');
+        calBtn.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    // Live countdown to Saturday, December 19, 2026 at 11:00 AM
+    const targetDate = new Date(2026, 11, 19, 11, 0, 0).getTime();
+    const cdDays = document.getElementById('cd-days');
+    const cdHours = document.getElementById('cd-hours');
+    const cdMins = document.getElementById('cd-mins');
+    const cdSecs = document.getElementById('cd-secs');
+    const cdLabel = document.getElementById('countdown-label');
+
+    function pad(n) {
+      return String(n).padStart(2, '0');
+    }
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = targetDate - now;
+
+      if (diff <= 0) {
+        cdDays.textContent = '00';
+        cdHours.textContent = '00';
+        cdMins.textContent = '00';
+        cdSecs.textContent = '00';
+        cdLabel.textContent = "Celebrating Ava Lucia's Baptism!";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      cdDays.textContent = pad(days);
+      cdHours.textContent = pad(hours);
+      cdMins.textContent = pad(mins);
+      cdSecs.textContent = pad(secs);
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Scroll-reveal for dividers, venue, dress code, RSVP, and gallery frames
+    const revealTargets = document.querySelectorAll(
+      '.section-divider, .venue-item, .venue-sep, .info-block, .gallery-slot'
+    );
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.05, rootMargin: '0px 0px -15px 0px' }
+      );
+      revealTargets.forEach((el) => io.observe(el));
+    } else {
+      revealTargets.forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
