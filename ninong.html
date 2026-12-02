@@ -615,6 +615,26 @@
       }
     }
 
+    @keyframes leafFlutter {
+      0%, 100% { transform: rotate(-2.8deg); }
+      50%      { transform: rotate(3.8deg); }
+    }
+
+    @keyframes leafFlutterAlt {
+      0%, 100% { transform: rotate(2.8deg); }
+      50%      { transform: rotate(-3.8deg); }
+    }
+
+    #euc-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutter 3s ease-in-out infinite;
+    }
+
+    #olive-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutterAlt 3.6s ease-in-out infinite;
+    }
+
     .message-text {
       max-width: 400px;
       font-size: 16px;

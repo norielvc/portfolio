@@ -1135,6 +1135,26 @@
       50%      { transform: translate3d(0, -4px, 0) rotate(1.1deg); }
     }
 
+    @keyframes leafFlutter {
+      0%, 100% { transform: rotate(-2.8deg); }
+      50%      { transform: rotate(3.8deg); }
+    }
+
+    @keyframes leafFlutterAlt {
+      0%, 100% { transform: rotate(2.8deg); }
+      50%      { transform: rotate(-3.8deg); }
+    }
+
+    #euc-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutter 3s ease-in-out infinite;
+    }
+
+    #olive-leaf path {
+      transform-origin: 0px 0px;
+      animation: leafFlutterAlt 3.6s ease-in-out infinite;
+    }
+
     @keyframes bowSway {
       0%, 100% { transform: translate3d(-50%, 0, 0) rotate(0deg); }
       50%      { transform: translate3d(-50%, 0, 0) rotate(3deg); }
