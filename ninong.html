@@ -590,8 +590,8 @@
     }
 
     @keyframes fadeUpIn {
-      from { opacity: 0; transform: translate3d(0, 24px, 0) scale(0.98); }
-      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+      from { opacity: 0; transform: translate3d(0, 14px, 0); }
+      to { opacity: 1; transform: translate3d(0, 0, 0); }
     }
 
     /* ── WELCOME ENVELOPE & WAX SEAL OVERLAY ────────────────────── */
@@ -599,15 +599,14 @@
       overflow: hidden;
     }
 
-    body:not(.is-revealed) .cross-icon,
-    body:not(.is-revealed) .kicker,
-    body:not(.is-revealed) .question-script,
-    body:not(.is-revealed) .centerpiece,
-    body:not(.is-revealed) .message-text,
-    body:not(.is-revealed) .signature-line,
-    body:not(.is-revealed) .accept-area {
-      animation: none !important;
-      opacity: 0;
+    body.overlay-open .cross-icon,
+    body.overlay-open .kicker,
+    body.overlay-open .question-script,
+    body.overlay-open .centerpiece,
+    body.overlay-open .message-text,
+    body.overlay-open .signature-line,
+    body.overlay-open .accept-area {
+      animation-play-state: paused;
     }
 
     .envelope-overlay {
@@ -638,7 +637,7 @@
     @keyframes envelopeEnter {
       from {
         opacity: 0;
-        transform: translate3d(0, 28px, 0) scale(0.9);
+        transform: translate3d(0, 22px, 0) scale(0.94);
       }
       to {
         opacity: 1;
@@ -658,17 +657,17 @@
 
     .overlay-kicker {
       opacity: 0;
-      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
     }
 
     .overlay-title {
       opacity: 0;
-      animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
     }
 
     .overlay-sub {
       opacity: 0;
-      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards;
     }
 
     .envelope-card {
@@ -684,7 +683,7 @@
         0 8px 20px rgba(86, 48, 60, 0.1);
       overflow: hidden;
       opacity: 0;
-      animation: envelopeEnter 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.58s forwards;
+      animation: envelopeEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards;
       will-change: transform, opacity;
     }
 
@@ -1310,8 +1309,7 @@
 
       setTimeout(() => {
         document.body.classList.remove('overlay-open');
-        document.body.classList.add('is-revealed');
-      }, 280);
+      }, 180);
 
       let removed = false;
       const cleanup = () => {
