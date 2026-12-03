@@ -325,7 +325,6 @@
       margin-bottom: 10px;
       filter: drop-shadow(0 2px 5px rgba(156, 122, 31, 0.35));
       opacity: 0;
-      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
     }
 
     .kicker {
@@ -337,7 +336,6 @@
       color: var(--text-muted);
       margin-bottom: 8px;
       opacity: 0;
-      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards;
     }
 
     .question-script {
@@ -352,7 +350,6 @@
       padding: 4px 8px;
       margin-bottom: 6px;
       opacity: 0;
-      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
     }
 
     .centerpiece {
@@ -364,7 +361,6 @@
       align-items: center;
       justify-content: center;
       opacity: 0;
-      animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards;
     }
 
     .photo-circle {
@@ -447,7 +443,6 @@
       color: var(--text-ink);
       margin: 4px auto 22px;
       opacity: 0;
-      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.54s forwards;
     }
 
     .signature-line {
@@ -459,7 +454,6 @@
       color: var(--pink-deep);
       margin-bottom: 24px;
       opacity: 0;
-      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.62s forwards;
     }
 
     /* ── ONLY OPTION: ACCEPT BUTTON ─────────────────────────────── */
@@ -470,7 +464,6 @@
       align-items: center;
       gap: 10px;
       opacity: 0;
-      animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards;
     }
 
     .accept-btn {
@@ -599,15 +592,13 @@
       overflow: hidden;
     }
 
-    body.overlay-open .cross-icon,
-    body.overlay-open .kicker,
-    body.overlay-open .question-script,
-    body.overlay-open .centerpiece,
-    body.overlay-open .message-text,
-    body.overlay-open .signature-line,
-    body.overlay-open .accept-area {
-      animation-play-state: paused;
-    }
+    body.is-revealed .cross-icon      { animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards; }
+    body.is-revealed .kicker          { animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards; }
+    body.is-revealed .question-script { animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards; }
+    body.is-revealed .centerpiece     { animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards; }
+    body.is-revealed .message-text    { animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.54s forwards; }
+    body.is-revealed .signature-line  { animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.62s forwards; }
+    body.is-revealed .accept-area     { animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards; }
 
     .envelope-overlay {
       position: fixed;
@@ -657,17 +648,14 @@
 
     .overlay-kicker {
       opacity: 0;
-      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
     }
 
     .overlay-title {
       opacity: 0;
-      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
     }
 
     .overlay-sub {
       opacity: 0;
-      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards;
     }
 
     .envelope-card {
@@ -683,8 +671,27 @@
         0 8px 20px rgba(86, 48, 60, 0.1);
       overflow: hidden;
       opacity: 0;
-      animation: envelopeEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards;
       will-change: transform, opacity;
+    }
+
+    .envelope-overlay.is-ready .overlay-kicker {
+      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+    }
+
+    .envelope-overlay.is-ready .overlay-title {
+      animation: fadeUpIn 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+    }
+
+    .envelope-overlay.is-ready .overlay-sub {
+      animation: fadeUpIn 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.36s forwards;
+    }
+
+    .envelope-overlay.is-ready .envelope-card {
+      animation: envelopeEnter 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards;
+    }
+
+    .envelope-overlay.is-ready .overlay-tap-hint {
+      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards, hintFade 2s ease-in-out 1.45s infinite;
     }
 
     .envelope-flap-lines {
@@ -822,7 +829,7 @@
       text-transform: uppercase;
       color: var(--pink-deep);
       opacity: 0;
-      animation: fadeUpIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards, hintFade 2s ease-in-out 1.45s infinite;
+    }
     }
 
     @keyframes hintFade {
@@ -1303,13 +1310,22 @@
     const envelopeOverlay = document.getElementById('envelope-overlay');
     const waxSealBtn = document.getElementById('wax-seal-btn');
 
+    if (envelopeOverlay) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          envelopeOverlay.classList.add('is-ready');
+        });
+      });
+    }
+
     function openEnvelope() {
       if (!envelopeOverlay || envelopeOverlay.classList.contains('is-opening')) return;
       envelopeOverlay.classList.add('is-opening');
 
       setTimeout(() => {
         document.body.classList.remove('overlay-open');
-      }, 180);
+        document.body.classList.add('is-revealed');
+      }, 220);
 
       let removed = false;
       const cleanup = () => {
