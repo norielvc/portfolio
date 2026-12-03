@@ -2720,7 +2720,7 @@
     </div>
   </div>
 
-  <audio id="bg-music" loop preload="auto">
+  <audio id="bg-music" autoplay loop preload="auto">
     <source src="invitation/Thoughtful_%20Beautiful%20Relaxing%20Music%20by%20Peder%20B.%20Helland%20%5BCT0nLaQbidc%5D.mp3" type="audio/mpeg" />
   </audio>
 
@@ -2751,16 +2751,16 @@
 
     function startBaptismMusic(onBlocked) {
       if (!bgMusic) return;
-      bgMusic.volume = 0.02;
+      bgMusic.volume = 0.28;
       const playPromise = bgMusic.play();
       if (playPromise && typeof playPromise.then === 'function') {
         playPromise.then(() => {
-          fadeAudioTo(TARGET_VOLUME, 1500);
+          fadeAudioTo(TARGET_VOLUME, 450);
         }).catch(() => {
           if (typeof onBlocked === 'function') onBlocked();
         });
       } else {
-        fadeAudioTo(TARGET_VOLUME, 1500);
+        fadeAudioTo(TARGET_VOLUME, 450);
       }
     }
 
