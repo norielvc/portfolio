@@ -2749,14 +2749,16 @@
       }, stepTime);
     }
 
-    function startBaptismMusic() {
+    function startBaptismMusic(onBlocked) {
       if (!bgMusic) return;
       bgMusic.volume = 0.02;
       const playPromise = bgMusic.play();
       if (playPromise && typeof playPromise.then === 'function') {
         playPromise.then(() => {
           fadeAudioTo(TARGET_VOLUME, 1500);
-        }).catch(() => {});
+        }).catch(() => {
+          if (typeof onBlocked === 'function') onBlocked();
+        });
       } else {
         fadeAudioTo(TARGET_VOLUME, 1500);
       }
@@ -2770,12 +2772,62 @@
     if (skipEnvelope) {
       if (envelopeOverlay) envelopeOverlay.remove();
       document.body.classList.remove('overlay-open');
-      // Start background music on first interaction if browser blocks autoplay
-      startBaptismMusic();
-      const resumeOnTap = () => {
-        if (bgMusic && bgMusic.paused) startBaptismMusic();
+
+      let musicUnlockPill = null;
+      const removeUnlockListeners = () => {
+        ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
+          document.removeEventListener(evt, resumeOnTap, true);
+        });
+        if (musicUnlockPill) {
+          musicUnlockPill.remove();
+          musicUnlockPill = null;
+        }
       };
-      document.addEventListener('pointerdown', resumeOnTap, { once: true });
+
+      const resumeOnTap = () => {
+        if (!bgMusic) return;
+        if (!bgMusic.paused) {
+          removeUnlockListeners();
+          return;
+        }
+        startBaptismMusic();
+        setTimeout(() => {
+          if (bgMusic && !bgMusic.paused) removeUnlockListeners();
+        }, 120);
+      };
+
+      const showUnlockPill = () => {
+        if (musicUnlockPill) return;
+        musicUnlockPill = document.createElement('button');
+        musicUnlockPill.type = 'button';
+        musicUnlockPill.textContent = 'Tap for Music \u266A';
+        musicUnlockPill.style.cssText = [
+          'position:fixed',
+          'right:16px',
+          'bottom:16px',
+          'z-index:9000',
+          'border:1px solid rgba(201,111,137,0.45)',
+          'background:rgba(255,255,255,0.92)',
+          'color:#9e4b64',
+          'font-family:Montserrat,sans-serif',
+          'font-size:10px',
+          'font-weight:600',
+          'letter-spacing:0.14em',
+          'text-transform:uppercase',
+          'padding:9px 15px',
+          'border-radius:999px',
+          'cursor:pointer',
+          'box-shadow:0 6px 18px rgba(86,48,60,0.18)'
+        ].join(';');
+        musicUnlockPill.addEventListener('click', resumeOnTap);
+        document.body.appendChild(musicUnlockPill);
+      };
+
+      ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
+        document.addEventListener(evt, resumeOnTap, { capture: true, passive: true });
+      });
+
+      startBaptismMusic(showUnlockPill);
     }
 
     function openInvitation() {
