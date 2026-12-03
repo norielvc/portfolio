@@ -2767,35 +2767,39 @@
     // Welcome Wax-Seal Overlay
     const envelopeOverlay = document.getElementById('envelope-overlay');
     const waxSealBtn = document.getElementById('wax-seal-btn');
-    const skipEnvelope = new URLSearchParams(window.location.search).get('open') === '1';
+    const urlParams = new URLSearchParams(window.location.search);
+    const skipEnvelope = urlParams.get('open') === '1';
+    const isEmbedded = urlParams.get('embed') === '1';
 
     if (skipEnvelope) {
       if (envelopeOverlay) envelopeOverlay.remove();
       document.body.classList.remove('overlay-open');
 
-      const removeUnlockListeners = () => {
+      if (!isEmbedded) {
+        const removeUnlockListeners = () => {
+          ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
+            document.removeEventListener(evt, resumeOnTap, true);
+          });
+        };
+
+        const resumeOnTap = () => {
+          if (!bgMusic) return;
+          if (!bgMusic.paused) {
+            removeUnlockListeners();
+            return;
+          }
+          startBaptismMusic();
+          setTimeout(() => {
+            if (bgMusic && !bgMusic.paused) removeUnlockListeners();
+          }, 120);
+        };
+
         ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
-          document.removeEventListener(evt, resumeOnTap, true);
+          document.addEventListener(evt, resumeOnTap, { capture: true, passive: true });
         });
-      };
 
-      const resumeOnTap = () => {
-        if (!bgMusic) return;
-        if (!bgMusic.paused) {
-          removeUnlockListeners();
-          return;
-        }
         startBaptismMusic();
-        setTimeout(() => {
-          if (bgMusic && !bgMusic.paused) removeUnlockListeners();
-        }, 120);
-      };
-
-      ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
-        document.addEventListener(evt, resumeOnTap, { capture: true, passive: true });
-      });
-
-      startBaptismMusic();
+      }
     }
 
     function openInvitation() {

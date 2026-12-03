@@ -1305,6 +1305,10 @@
     </div>
   </main>
 
+  <audio id="bg-music" loop preload="auto">
+    <source src="invitation/Thoughtful_%20Beautiful%20Relaxing%20Music%20by%20Peder%20B.%20Helland%20%5BCT0nLaQbidc%5D.mp3" type="audio/mpeg" />
+  </audio>
+
   <script>
     // Welcome Wax-Seal Overlay
     const envelopeOverlay = document.getElementById('envelope-overlay');
@@ -1350,8 +1354,39 @@
     const acceptedBox = document.getElementById('accepted-box');
     const inviteLinkBtn = document.getElementById('invite-link-btn');
 
-    if (inviteLinkBtn && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
-      inviteLinkBtn.href = '/invitation?open=1';
+    const inviteBase = (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') ? '/invitation' : 'invitation.html';
+    if (inviteLinkBtn) {
+      inviteLinkBtn.href = `${inviteBase}?open=1`;
+      inviteLinkBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const bgMusic = document.getElementById('bg-music');
+        if (bgMusic) {
+          bgMusic.volume = 0.28;
+          const p = bgMusic.play();
+          const fadeIn = () => {
+            const start = bgMusic.volume;
+            const steps = 18;
+            let step = 0;
+            const timer = setInterval(() => {
+              step += 1;
+              bgMusic.volume = Math.min(0.45, start + (0.45 - start) * (step / steps));
+              if (step >= steps) clearInterval(timer);
+            }, 25);
+          };
+          if (p && typeof p.then === 'function') p.then(fadeIn).catch(() => {});
+          else fadeIn();
+        }
+
+        const frame = document.createElement('iframe');
+        frame.src = `${inviteBase}?open=1&embed=1`;
+        frame.title = 'Baptism Invitation — Ava Lucia';
+        frame.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99999;background:#f3e2e9;';
+        document.body.style.overflow = 'hidden';
+        document.body.appendChild(frame);
+        try {
+          history.replaceState(null, '', inviteBase);
+        } catch (_) {}
+      });
     }
 
     function launchCelebrationConfetti() {
