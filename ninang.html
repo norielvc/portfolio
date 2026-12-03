@@ -599,14 +599,15 @@
       overflow: hidden;
     }
 
-    body.overlay-open .cross-icon,
-    body.overlay-open .kicker,
-    body.overlay-open .question-script,
-    body.overlay-open .centerpiece,
-    body.overlay-open .message-text,
-    body.overlay-open .signature-line,
-    body.overlay-open .accept-area {
-      animation-play-state: paused;
+    body:not(.is-revealed) .cross-icon,
+    body:not(.is-revealed) .kicker,
+    body:not(.is-revealed) .question-script,
+    body:not(.is-revealed) .centerpiece,
+    body:not(.is-revealed) .message-text,
+    body:not(.is-revealed) .signature-line,
+    body:not(.is-revealed) .accept-area {
+      animation: none !important;
+      opacity: 0;
     }
 
     .envelope-overlay {
@@ -1309,7 +1310,8 @@
 
       setTimeout(() => {
         document.body.classList.remove('overlay-open');
-      }, 180);
+        document.body.classList.add('is-revealed');
+      }, 280);
 
       let removed = false;
       const cleanup = () => {
