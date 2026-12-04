@@ -1377,10 +1377,28 @@
           else fadeIn();
         }
 
+        const loader = document.createElement('div');
+        loader.setAttribute('role', 'status');
+        loader.setAttribute('aria-label', 'Loading invitation');
+        loader.style.cssText = 'position:fixed;inset:0;z-index:99998;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(circle at 50% 45%,#fffcfd 0%,#f5e2ea 100%);transition:opacity 0.35s ease;';
+        loader.innerHTML = '<div style="width:42px;height:42px;border-radius:50%;border:3px solid rgba(201,111,137,0.22);border-top-color:#c96f89;border-right-color:#d4af37;animation:loaderSpin 0.85s linear infinite;"></div><span style="font-family:Montserrat,sans-serif;font-size:10px;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:#9e4b64;">Loading Invitation</span>';
+        if (!document.getElementById('loader-spin-style')) {
+          const st = document.createElement('style');
+          st.id = 'loader-spin-style';
+          st.textContent = '@keyframes loaderSpin{to{transform:rotate(360deg);}}';
+          document.head.appendChild(st);
+        }
+        document.body.appendChild(loader);
+
         const frame = document.createElement('iframe');
         frame.src = `${inviteBase}?open=1&embed=1`;
         frame.title = 'Baptism Invitation — Ava Lucia';
-        frame.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99999;background:#f3e2e9;';
+        frame.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;border:0;z-index:99999;background:transparent;opacity:0;transition:opacity 0.35s ease;';
+        frame.addEventListener('load', () => {
+          frame.style.opacity = '1';
+          loader.style.opacity = '0';
+          setTimeout(() => loader.remove(), 400);
+        }, { once: true });
         document.body.style.overflow = 'hidden';
         document.body.appendChild(frame);
         try {

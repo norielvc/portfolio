@@ -1956,9 +1956,55 @@
         outline: none;
       }
     }
+    .page-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 100000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      background: radial-gradient(circle at 50% 45%, #fffcfd 0%, #f5e2ea 100%);
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+
+    .page-loader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .loader-spinner {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 3px solid rgba(201, 111, 137, 0.22);
+      border-top-color: var(--pink-rose);
+      border-right-color: var(--gold-mid);
+      animation: loaderSpin 0.85s linear infinite;
+    }
+
+    .loader-text {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--pink-deep);
+    }
+
+    @keyframes loaderSpin {
+      to { transform: rotate(360deg); }
+    }
   </style>
 </head>
 <body class="overlay-open">
+  <!-- Page Loading Indicator -->
+  <div class="page-loader" id="page-loader" role="status" aria-live="polite" aria-label="Loading invitation">
+    <div class="loader-spinner" aria-hidden="true"></div>
+    <span class="loader-text">Loading Invitation</span>
+  </div>
   <!-- Welcome Overlay -->
   <div class="envelope-overlay" id="envelope-overlay" role="dialog" aria-modal="true" aria-label="Baptism Invitation Welcome">
     <!-- Floating garden petals behind envelope -->
@@ -2721,6 +2767,20 @@
   </audio>
 
   <script>
+    // Page Loader hide on load (with safety fallback)
+    const pageLoader = document.getElementById('page-loader');
+    function hidePageLoader() {
+      if (!pageLoader || pageLoader.classList.contains('is-hidden')) return;
+      pageLoader.classList.add('is-hidden');
+      setTimeout(() => pageLoader.remove(), 500);
+    }
+    if (document.readyState === 'complete') {
+      hidePageLoader();
+    } else {
+      window.addEventListener('load', hidePageLoader, { once: true });
+      setTimeout(hidePageLoader, 2500);
+    }
+
     // Background Music (MP3) with gentle fade-in
     const bgMusic = document.getElementById('bg-music');
     const TARGET_VOLUME = 0.45;
