@@ -1361,21 +1361,31 @@
         e.preventDefault();
         const bgMusic = document.getElementById('bg-music');
         if (bgMusic) {
-          bgMusic.volume = 0.28;
+          // Unlock audio on user tap, keep silent until invitation finishes loading
+          bgMusic.muted = true;
+          bgMusic.volume = 0;
           const p = bgMusic.play();
-          const fadeIn = () => {
-            const start = bgMusic.volume;
-            const steps = 18;
-            let step = 0;
-            const timer = setInterval(() => {
-              step += 1;
-              bgMusic.volume = Math.min(0.45, start + (0.45 - start) * (step / steps));
-              if (step >= steps) clearInterval(timer);
-            }, 25);
-          };
-          if (p && typeof p.then === 'function') p.then(fadeIn).catch(() => {});
-          else fadeIn();
+          if (p && typeof p.catch === 'function') p.catch(() => {});
         }
+
+        const startMusicAfterLoad = () => {
+          if (!bgMusic) return;
+          bgMusic.currentTime = 0;
+          bgMusic.muted = false;
+          bgMusic.volume = 0.28;
+          if (bgMusic.paused) {
+            const p = bgMusic.play();
+            if (p && typeof p.catch === 'function') p.catch(() => {});
+          }
+          const start = bgMusic.volume;
+          const steps = 18;
+          let step = 0;
+          const timer = setInterval(() => {
+            step += 1;
+            bgMusic.volume = Math.min(0.45, start + (0.45 - start) * (step / steps));
+            if (step >= steps) clearInterval(timer);
+          }, 25);
+        };
 
         const loader = document.createElement('div');
         loader.setAttribute('role', 'status');
@@ -1397,6 +1407,7 @@
         frame.addEventListener('load', () => {
           frame.style.opacity = '1';
           loader.style.opacity = '0';
+          startMusicAfterLoad();
           setTimeout(() => loader.remove(), 400);
         }, { once: true });
         document.body.style.overflow = 'hidden';
