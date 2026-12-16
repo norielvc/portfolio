@@ -3100,10 +3100,7 @@
         if (!isLocal) {
           const isIosInApp = /iPhone|iPad|iPod/i.test(navigator.userAgent) && /(FBAN|FBAV|Messenger|Instagram)/i.test(navigator.userAgent);
           if (isIosInApp) {
-            window.open('/Ava_Lucia_Baptism.ics', '_blank', 'noopener');
-            setTimeout(() => {
-              if (!document.hidden) showIosMessengerCalendarTip();
-            }, 600);
+            showIosMessengerCalendarTip();
             return;
           }
           // Real HTTPS endpoint with text/calendar MIME triggers Apple Calendar natively on iOS Safari
