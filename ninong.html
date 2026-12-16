@@ -184,7 +184,6 @@
       height: 100%;
       min-height: 100%;
       overflow: hidden;
-      contain: layout style paint;
     }
 
     .paper-texture {
@@ -194,8 +193,7 @@
       height: 100%;
       pointer-events: none;
       z-index: 1;
-      opacity: 0.28;
-      mix-blend-mode: multiply;
+      opacity: 0.34;
     }
 
     .gold-speckles {
@@ -217,8 +215,7 @@
       height: 18%;
       pointer-events: none;
       z-index: 1;
-      filter: blur(10px);
-      opacity: 0.45;
+      opacity: 0.4;
     }
 
     .corner-floral {
@@ -838,6 +835,9 @@
     }
 
     @media (max-width: 600px) {
+      .studio-backdrop {
+        display: none;
+      }
       body {
         padding: 0;
         justify-content: flex-start;
@@ -1024,23 +1024,6 @@
         <!-- Cotton watercolor paper grain & painterly watercolor washes -->
         <svg class="paper-texture" viewBox="0 0 500 710" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <defs>
-            <filter id="cottonPaper" x="0%" y="0%" width="100%" height="100%">
-              <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="4" seed="12" result="noise" />
-              <feDiffuseLighting in="noise" lighting-color="#fff8fa" surfaceScale="1.35" result="paper">
-                <feDistantLight azimuth="45" elevation="62" />
-              </feDiffuseLighting>
-            </filter>
-            <filter id="watercolorEdge" x="-25%" y="-25%" width="150%" height="150%">
-              <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="4" seed="7" result="wcNoise" />
-              <feDisplacementMap in="SourceGraphic" in2="wcNoise" scale="28" xChannelSelector="R" yChannelSelector="G" result="displaced" />
-              <feGaussianBlur in="displaced" stdDeviation="4.5" result="blurred" />
-              <feMerge>
-                <feMergeNode in="blurred" />
-              </feMerge>
-            </filter>
-            <filter id="washBlur" x="-20%" y="-20%" width="140%" height="140%">
-              <feGaussianBlur stdDeviation="14" />
-            </filter>
             <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
               <stop offset="0%" stop-color="#dbe6df" />
               <stop offset="60%" stop-color="#b4c8bc" />
@@ -1075,9 +1058,6 @@
               <stop offset="70%" stop-color="#fdf0f4" />
               <stop offset="100%" stop-color="#eed0da" />
             </radialGradient>
-            <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
-              <feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#693a48" flood-opacity="0.14" />
-            </filter>
             <g id="euc-leaf">
               <path d="M0,0 C8,-12 24,-14 32,0 C24,14 8,12 0,0 Z" />
               <path d="M2,0 Q16,-1 29,0" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="0.8" />
@@ -1086,7 +1066,7 @@
               <path d="M0,0 C10,-7 26,-6 36,0 C26,6 10,7 0,0 Z" />
               <path d="M2,0 L33,0" fill="none" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.7" />
             </g>
-            <g id="rose-bloom" filter="url(#softShadow)">
+            <g id="rose-bloom">
               <path d="M0,-24 C14,-25 24,-14 21,-2 C27,6 20,21 7,21 C1,27 -15,24 -19,12 C-27,5 -24,-12 -12,-18 C-8,-24 -3,-25 0,-24 Z" fill="url(#petalOuter)" />
               <path d="M-19,-8 C-23,-18 -10,-26 0,-21 C10,-26 22,-16 19,-5" fill="none" stroke="#fff8fa" stroke-width="1" stroke-opacity="0.75" />
               <path d="M-14,-4 C-16,-15 -4,-19 4,-14 C15,-14 19,-1 12,8 C13,17 -2,20 -10,13 C-18,11 -18,1 -14,-4 Z" fill="url(#petalMid)" />
@@ -1096,7 +1076,7 @@
               <path d="M-4,-3 C-1,-7 5,-5 5,0 C5,5 -2,6 -5,2 C-6,0 -5,-2 -4,-3 Z" fill="#9c4362" />
               <path d="M-3,-2 C0,-5 4,-3 3,1" fill="none" stroke="#fce8ef" stroke-width="0.9" stroke-linecap="round" />
             </g>
-            <g id="ivory-blossom" filter="url(#softShadow)">
+            <g id="ivory-blossom">
               <ellipse cx="0" cy="-9" rx="6.5" ry="8.5" fill="url(#ivoryPetal)" />
               <ellipse cx="8.5" cy="-2.8" rx="6.5" ry="8.5" transform="rotate(72 8.5 -2.8)" fill="url(#ivoryPetal)" />
               <ellipse cx="5.2" cy="7.5" rx="6.5" ry="8.5" transform="rotate(144 5.2 7.5)" fill="url(#ivoryPetal)" />
@@ -1117,24 +1097,22 @@
             </g>
           </defs>
 
-          <rect width="500" height="710" filter="url(#cottonPaper)" opacity="0.45" />
-
-          <g filter="url(#washBlur)" opacity="0.42">
-            <ellipse cx="45" cy="55" rx="135" ry="90" fill="#f4c7d7" />
-            <ellipse cx="465" cy="80" rx="115" ry="75" fill="#d4e5db" />
-            <ellipse cx="435" cy="660" rx="145" ry="85" fill="#f2c4d5" />
-            <ellipse cx="75" cy="675" rx="135" ry="78" fill="#d9e7df" />
+          <g opacity="0.42">
+            <ellipse cx="45" cy="55" rx="145" ry="95" fill="#f4c7d7" />
+            <ellipse cx="465" cy="80" rx="125" ry="80" fill="#d4e5db" />
+            <ellipse cx="435" cy="660" rx="155" ry="90" fill="#f2c4d5" />
+            <ellipse cx="75" cy="675" rx="145" ry="82" fill="#d9e7df" />
           </g>
 
-          <g filter="url(#watercolorEdge)">
-            <path d="M-20,-10 C55,-5 125,25 145,75 C115,95 45,105 -20,125 Z" fill="#f3c5d5" opacity="0.52" />
-            <path d="M-15,-15 C35,5 85,35 95,62 C65,78 20,70 -15,82 Z" fill="#e9a9bf" opacity="0.32" />
-            <path d="M520,-10 C435,-5 385,30 375,78 C410,95 470,90 520,115 Z" fill="#d5e6dc" opacity="0.5" />
-            <path d="M520,15 C465,30 430,52 435,84 C465,92 495,88 520,98 Z" fill="#f4cedb" opacity="0.35" />
-            <path d="M-20,635 C65,610 155,645 230,668 C175,695 85,725 -20,725 Z" fill="#f1c3d3" opacity="0.58" />
-            <path d="M-15,665 C55,648 135,668 185,692 C125,712 45,725 -15,720 Z" fill="#e5a7bd" opacity="0.34" />
-            <path d="M520,618 C430,612 345,642 265,672 C340,705 435,725 520,725 Z" fill="#d2e3d9" opacity="0.56" />
-            <path d="M520,655 C445,642 370,668 310,695 C385,715 460,725 520,720 Z" fill="#f2c8d7" opacity="0.44" />
+          <g opacity="0.72">
+            <path d="M-20,-10 C55,-5 125,25 145,75 C115,95 45,105 -20,125 Z" fill="#f3c5d5" opacity="0.48" />
+            <path d="M-15,-15 C35,5 85,35 95,62 C65,78 20,70 -15,82 Z" fill="#e9a9bf" opacity="0.28" />
+            <path d="M520,-10 C435,-5 385,30 375,78 C410,95 470,90 520,115 Z" fill="#d5e6dc" opacity="0.46" />
+            <path d="M520,15 C465,30 430,52 435,84 C465,92 495,88 520,98 Z" fill="#f4cedb" opacity="0.32" />
+            <path d="M-20,635 C65,610 155,645 230,668 C175,695 85,725 -20,725 Z" fill="#f1c3d3" opacity="0.52" />
+            <path d="M-15,665 C55,648 135,668 185,692 C125,712 45,725 -15,720 Z" fill="#e5a7bd" opacity="0.3" />
+            <path d="M520,618 C430,612 345,642 265,672 C340,705 435,725 520,725 Z" fill="#d2e3d9" opacity="0.5" />
+            <path d="M520,655 C445,642 370,668 310,695 C385,715 460,725 520,720 Z" fill="#f2c8d7" opacity="0.4" />
           </g>
         </svg>
 
@@ -1305,7 +1283,7 @@
     </div>
   </main>
 
-  <audio id="bg-music" loop preload="auto">
+  <audio id="bg-music" loop preload="none">
     <source src="invitation/Thoughtful_%20Beautiful%20Relaxing%20Music%20by%20Peder%20B.%20Helland%20%5BCT0nLaQbidc%5D.mp3" type="audio/mpeg" />
   </audio>
 
