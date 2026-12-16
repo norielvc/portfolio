@@ -1911,6 +1911,37 @@
       }
     }
 
+    /* Android Messenger / In-App WebView lightweight compositor mode */
+    body.is-webview #euc-leaf path,
+    body.is-webview #olive-leaf path,
+    body.is-webview .corner-floral,
+    body.is-webview .side-florals-left,
+    body.is-webview .side-florals-right,
+    body.is-webview .gold-speckles,
+    body.is-webview .venue-icon {
+      animation: none !important;
+      will-change: auto !important;
+    }
+
+    body.is-webview .cp-4,
+    body.is-webview .cp-5,
+    body.is-webview .cp-6,
+    body.is-webview .cp-7,
+    body.is-webview .cp-8,
+    body.is-webview .cp-9,
+    body.is-webview .cp-10,
+    body.is-webview .cp-11,
+    body.is-webview .cp-12 {
+      display: none;
+    }
+
+    body.is-webview .calendar-menu,
+    body.is-webview .photo-lightbox,
+    body.is-webview .lightbox-controls {
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
     /* ── PRINT STYLES ──────────────────────────────────────────── */
     @media print {
       body {
@@ -2769,6 +2800,11 @@
   </audio>
 
   <script>
+    // Enable lightweight compositor mode inside Android Messenger / in-app WebViews
+    if (/Android/i.test(navigator.userAgent) && /(FBAN|FBAV|Messenger|Instagram|; wv\))/i.test(navigator.userAgent)) {
+      document.body.classList.add('is-webview');
+    }
+
     // Page Loader hide as soon as DOM is interactive (with quick fallback)
     const pageLoader = document.getElementById('page-loader');
     function hidePageLoader() {

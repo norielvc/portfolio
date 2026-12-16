@@ -901,6 +901,21 @@
         font-size: 11px;
       }
     }
+    /* Android Messenger / In-App WebView lightweight compositor mode */
+    body.is-webview #euc-leaf path,
+    body.is-webview #olive-leaf path,
+    body.is-webview .corner-floral,
+    body.is-webview .side-florals-left,
+    body.is-webview .side-florals-right,
+    body.is-webview .gold-speckles {
+      animation: none !important;
+      will-change: auto !important;
+    }
+
+    body.is-webview .cp-3,
+    body.is-webview .cp-4 {
+      display: none;
+    }
   </style>
 </head>
 <body class="overlay-open">
@@ -1288,6 +1303,11 @@
   </audio>
 
   <script>
+    // Enable lightweight compositor mode inside Android Messenger / in-app WebViews
+    if (/Android/i.test(navigator.userAgent) && /(FBAN|FBAV|Messenger|Instagram|; wv\))/i.test(navigator.userAgent)) {
+      document.body.classList.add('is-webview');
+    }
+
     // Welcome Wax-Seal Overlay
     const envelopeOverlay = document.getElementById('envelope-overlay');
     const waxSealBtn = document.getElementById('wax-seal-btn');
