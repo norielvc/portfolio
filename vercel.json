@@ -3,6 +3,7 @@
     { "source": "/invitation", "destination": "/invitation.html" },
     { "source": "/ninong", "destination": "/ninong.html" },
     { "source": "/ninang", "destination": "/ninang.html" },
+    { "source": "/Ava_Lucia_Baptism.ics", "destination": "/api/baptism-ics" },
     { "source": "/send-email", "destination": "/api/send-email" },
     { "source": "/resume.docx", "destination": "/api/resume-docx" }
   ]

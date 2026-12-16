@@ -3050,11 +3050,22 @@
 
     if (icsBtn) {
       icsBtn.addEventListener('click', () => {
+        calWrap.classList.remove('open');
+        calBtn.setAttribute('aria-expanded', 'false');
+
+        const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        if (!isLocal) {
+          // Real HTTPS endpoint with text/calendar MIME triggers Apple Calendar natively on iOS
+          (window.top || window).location.href = '/Ava_Lucia_Baptism.ics';
+          return;
+        }
+
         const icsContent = [
           'BEGIN:VCALENDAR',
           'VERSION:2.0',
           'PRODID:-//Ava Lucia Baptism Invitation//EN',
           'CALSCALE:GREGORIAN',
+          'METHOD:PUBLISH',
           'BEGIN:VEVENT',
           'UID:ava-lucia-baptism-20261219@invitation',
           'DTSTAMP:20261202T000000Z',
@@ -3076,8 +3087,6 @@
         a.click();
         a.remove();
         URL.revokeObjectURL(url);
-        calWrap.classList.remove('open');
-        calBtn.setAttribute('aria-expanded', 'false');
       });
     }
 
