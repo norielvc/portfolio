@@ -3048,6 +3048,49 @@
       });
     }
 
+    function showIosMessengerCalendarTip() {
+      let tip = document.getElementById('ios-cal-tip');
+      if (tip) return;
+      tip = document.createElement('div');
+      tip.id = 'ios-cal-tip';
+      tip.setAttribute('role', 'dialog');
+      tip.setAttribute('aria-modal', 'true');
+      tip.style.cssText = 'position:fixed;inset:0;z-index:100001;background:rgba(48,26,34,0.68);display:flex;align-items:center;justify-content:center;padding:20px;';
+      tip.innerHTML = [
+        '<div style="width:min(100%,340px);background:#fffcfd;border:1px solid rgba(201,111,137,0.45);border-radius:14px;padding:22px 20px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,0.28);font-family:Montserrat,sans-serif;">',
+        '<p style="font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#9e4b64;margin-bottom:8px;">Open in Safari for Apple Calendar</p>',
+        '<p style="font-size:12px;line-height:1.55;color:#382c30;margin-bottom:16px;">Messenger&rsquo;s built-in browser blocks calendar downloads. Tap <strong>&bull;&bull;&bull;</strong> (or the <strong>Safari</strong> icon) and choose <strong>Open in Safari</strong>, or copy the calendar link below.</p>',
+        '<div style="display:flex;flex-direction:column;gap:8px;">',
+        '<button type="button" id="copy-ics-link-btn" style="border:none;border-radius:999px;background:linear-gradient(135deg,#c96f89,#9e4b64);color:#fff;font-family:Montserrat,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:11px 18px;cursor:pointer;">Copy Calendar Link</button>',
+        '<button type="button" id="close-ics-tip-btn" style="border:1px solid rgba(201,111,137,0.38);border-radius:999px;background:#fff;color:#9e4b64;font-family:Montserrat,sans-serif;font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:9px 16px;cursor:pointer;">Close</button>',
+        '</div>',
+        '</div>'
+      ].join('');
+      document.body.appendChild(tip);
+
+      const copyBtn = document.getElementById('copy-ics-link-btn');
+      const closeBtn = document.getElementById('close-ics-tip-btn');
+      const icsUrl = `${location.origin}/Ava_Lucia_Baptism.ics`;
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(icsUrl).then(() => {
+              copyBtn.textContent = 'Copied! Paste in Safari';
+            }).catch(() => {});
+          } else {
+            copyBtn.textContent = icsUrl;
+          }
+        });
+      }
+      if (closeBtn) {
+        closeBtn.addEventListener('click', () => tip.remove());
+      }
+      tip.addEventListener('click', (e) => {
+        if (e.target === tip) tip.remove();
+      });
+    }
+
     if (icsBtn) {
       icsBtn.addEventListener('click', () => {
         calWrap.classList.remove('open');
@@ -3055,7 +3098,15 @@
 
         const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
         if (!isLocal) {
-          // Real HTTPS endpoint with text/calendar MIME triggers Apple Calendar natively on iOS
+          const isIosInApp = /iPhone|iPad|iPod/i.test(navigator.userAgent) && /(FBAN|FBAV|Messenger|Instagram)/i.test(navigator.userAgent);
+          if (isIosInApp) {
+            window.open('/Ava_Lucia_Baptism.ics', '_blank', 'noopener');
+            setTimeout(() => {
+              if (!document.hidden) showIosMessengerCalendarTip();
+            }, 600);
+            return;
+          }
+          // Real HTTPS endpoint with text/calendar MIME triggers Apple Calendar natively on iOS Safari
           (window.top || window).location.href = '/Ava_Lucia_Baptism.ics';
           return;
         }
